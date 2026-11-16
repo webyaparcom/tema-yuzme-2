@@ -1,0 +1,113 @@
+{
+  "data": [
+    {
+      "id": "cs9tcp2k4e",
+      "name": {
+        "tr": "Ücretler",
+        "en": "Fees",
+        "ar": "الرسوم"
+      },
+      "description": {
+        "tr": "Yaşa ve seviyeye göre aylık paketler (kurgusal fiyatlar).",
+        "en": "Monthly packages by age and level (fictional prices).",
+        "ar": "باقات شهرية حسب العمر والمستوى (أسعار افتراضية)."
+      },
+      "path": "hizmetler",
+      "icon": "payments",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "cyq0ag",
+          "j3fo3d"
+        ],
+        "footer": []
+      },
+      "index": 0
+    },
+    {
+      "name": {
+        "tr": "Havuz",
+        "en": "Pool",
+        "ar": "المسبح"
+      },
+      "status": "play",
+      "id": "hakkimizda",
+      "path": "hakkimizda",
+      "category": "",
+      "url": "",
+      "index": 1,
+      "icon": "pool",
+      "desing": {
+        "header": [],
+        "body": [
+          "5pg58j",
+          "jrj1h9",
+          "mi0p6o"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Su ölçümleri, eğitmen ve cankurtaran vardiyaları.",
+        "en": "Water readings, coach and lifeguard shifts.",
+        "ar": "قياسات الماء ومناوبات المدربين والمنقذين."
+      }
+    },
+    {
+      "id": "e5jc61w65g",
+      "name": {
+        "tr": "Kayıt",
+        "en": "Booking",
+        "ar": "التسجيل"
+      },
+      "description": {
+        "tr": "Ders × gün seans tablosundan kayıt talebi (demo).",
+        "en": "Booking request from the class × day session table (demo).",
+        "ar": "طلب تسجيل من جدول الحصص حسب الحصة واليوم (تجريبي)."
+      },
+      "path": "teklif-al",
+      "icon": "event_available",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "ug801f"
+        ],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "name": {
+        "tr": "İletişim",
+        "en": "Contact",
+        "ar": "اتصل بنا"
+      },
+      "status": "play",
+      "id": "iletisim",
+      "path": "iletisim",
+      "category": "",
+      "url": "",
+      "index": 3,
+      "icon": "call",
+      "desing": {
+        "header": [],
+        "body": [
+          "w920dc",
+          "k8mp01"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Adres, telefon, WhatsApp ve havuz saatleri.",
+        "en": "Address, phone, WhatsApp and pool hours.",
+        "ar": "العنوان والهاتف وواتساب وساعات المسبح."
+      }
+    }
+  ],
+  "desc": []
+}

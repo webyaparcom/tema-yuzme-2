@@ -1,0 +1,40 @@
+{
+  "id": "cs9tcp2k4e",
+  "name": {
+    "tr": "Ücretler",
+    "en": "Fees",
+    "ar": "الرسوم"
+  },
+  "description": {
+    "tr": "Yaşa ve seviyeye göre aylık paketler (kurgusal fiyatlar).",
+    "en": "Monthly packages by age and level (fictional prices).",
+    "ar": "باقات شهرية حسب العمر والمستوى (أسعار افتراضية)."
+  },
+  "keyword": {
+    "tr": "Dersler",
+    "en": "Lessons",
+    "ar": "الحصص"
+  },
+  "path": "hizmetler",
+  "icon": "payments",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "cyq0ag",
+      "j3fo3d"
+    ],
+    "footer": []
+  },
+  "index": 0,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Ücretler",
+    "en": "Fees",
+    "ar": "الرسوم"
+  },
+  "date": "2026-11-16T18:01:16.157Z",
+  "update": "2026-11-16T18:04:24.612Z"
+}

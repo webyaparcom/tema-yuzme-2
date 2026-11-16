@@ -1,0 +1,48 @@
+{
+  "name": {
+    "tr": "Havuz",
+    "en": "Pool",
+    "ar": "المسبح"
+  },
+  "status": "play",
+  "category": "",
+  "id": "hakkimizda",
+  "url": "",
+  "path": "hakkimizda",
+  "index": 1,
+  "icon": "pool",
+  "desing": {
+    "header": [],
+    "body": [
+      "5pg58j",
+      "jrj1h9",
+      "mi0p6o"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "Su ölçümleri, eğitmen ve cankurtaran vardiyaları.",
+    "en": "Water readings, coach and lifeguard shifts.",
+    "ar": "قياسات الماء ومناوبات المدربين والمنقذين."
+  },
+  "spot": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "Havuz",
+    "en": "Pool",
+    "ar": "المسبح"
+  },
+  "keyword": {
+    "tr": "havuz, cankurtaran",
+    "en": "pool, lifeguard",
+    "ar": "مسبح، منقذ"
+  },
+  "text": {},
+  "update": "2026-11-16T18:04:24.619Z",
+  "date": "2026-10-30"
+}

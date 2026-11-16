@@ -1,0 +1,39 @@
+{
+  "id": "e5jc61w65g",
+  "name": {
+    "tr": "Kayıt",
+    "en": "Booking",
+    "ar": "التسجيل"
+  },
+  "description": {
+    "tr": "Ders × gün seans tablosundan kayıt talebi (demo).",
+    "en": "Booking request from the class × day session table (demo).",
+    "ar": "طلب تسجيل من جدول الحصص حسب الحصة واليوم (تجريبي)."
+  },
+  "keyword": {
+    "tr": "kayıt, seans",
+    "en": "booking, session",
+    "ar": "تسجيل، حصة"
+  },
+  "path": "teklif-al",
+  "icon": "event_available",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "ug801f"
+    ],
+    "footer": []
+  },
+  "index": 2,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Kayıt",
+    "en": "Booking",
+    "ar": "التسجيل"
+  },
+  "date": "2026-11-16T18:01:16.166Z",
+  "update": "2026-11-16T18:04:24.624Z"
+}

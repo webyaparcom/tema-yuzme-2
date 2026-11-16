@@ -1,0 +1,3381 @@
+{
+  "data": [
+    {
+      "name": "Demo Bandı",
+      "path": "demo-bandi",
+      "local": "header",
+      "category": "demo",
+      "id": "k8db01",
+      "desing": {
+        "tone": "info",
+        "bandBg": "",
+        "bandFg": "",
+        "ctaHref": "https://webyapar.com/temalar",
+        "ariaLabel": {
+          "tr": "Demo site uyarısı",
+          "en": "Demo site notice",
+          "ar": "تنبيه الموقع التجريبي"
+        },
+        "text": {
+          "tr": "Bu bir demo sitedir — içerik kurgusaldır, ödeme alınmaz",
+          "en": "This is a demo site — the content is fictional and no payment is taken",
+          "ar": "هذا موقع تجريبي — المحتوى افتراضي ولا يتم تحصيل أي مدفوعات"
+        },
+        "ctaText": {
+          "tr": "Bu temayı iste",
+          "en": "Get this theme",
+          "ar": "اطلب هذا القالب"
+        },
+        "newTabText": {
+          "tr": "(yeni sekmede açılır)",
+          "en": "(opens in a new tab)",
+          "ar": "(يفتح في علامة تبويب جديدة)"
+        },
+        "girisHref": "",
+        "girisText": {
+          "tr": "Üye Girişi",
+          "en": "Login",
+          "ar": "تسجيل الدخول"
+        },
+        "hataBildir": "https://webyapar.com/api/portal/tema-hata.js"
+      },
+      "version": "1.0.0",
+      "icon": "info",
+      "index": 0
+    },
+    {
+      "name": "Menü 4",
+      "path": "menu-4",
+      "local": "header",
+      "category": "menu",
+      "id": "k8mn01",
+      "desing": {
+        "logo": "logo.png",
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "height": "84px",
+        "background-color": "var(--mx-site-bg, #ffffff)",
+        "menubg": "",
+        "menutext": "#fff",
+        "menuhoverbg": "rgba(255,255,255,.18)"
+      },
+      "version": "1.0.0",
+      "icon": "menu",
+      "index": 1
+    },
+    {
+      "name": "Hero 2 (Ortalanmış)",
+      "path": "hero-2",
+      "local": "body",
+      "category": "hero",
+      "id": "k8hr01",
+      "desing": {
+        "max": "1200px",
+        "gradient": "linear-gradient(135deg, color-mix(in srgb, var(--mx-site-primary, #2563eb) 42%, #000), color-mix(in srgb, var(--mx-site-primary, #2563eb) 24%, #000))",
+        "glow1": "rgba(255,255,255,.16)",
+        "glow2": "rgba(255,255,255,.1)",
+        "btnbg": "var(--mx-site-surface, #ffffff)",
+        "btncolor": "var(--mx-site-text, #1b1b1b)",
+        "badge": {
+          "tr": "Emlak",
+          "en": "Real estate",
+          "ar": "عقارات"
+        },
+        "title": {
+          "tr": "Hayalinizdeki yeri birlikte bulalım",
+          "en": "Let's find your dream home together",
+          "ar": "لنجد معًا المكان الذي تحلم به"
+        },
+        "description": {
+          "tr": "Satılık ve kiralık seçkin portföy, şeffaf süreç, her ilanda yetki belgesi numarası.",
+          "en": "A curated sale and rental portfolio, a transparent process, a permit number on every listing.",
+          "ar": "محفظة مختارة للبيع والإيجار وعملية شفافة ورقم ترخيص في كل إعلان."
+        },
+        "btn1Text": {
+          "tr": "İlanları gör",
+          "en": "Browse listings",
+          "ar": "تصفح الإعلانات"
+        },
+        "btn1Url": "ilanlar",
+        "btn2Text": {
+          "tr": "Değerleme",
+          "en": "Valuation",
+          "ar": "التقييم"
+        },
+        "btn2Url": "iletisim"
+      },
+      "version": "1.0.0",
+      "icon": "hero",
+      "index": 2
+    },
+    {
+      "name": "İlan Filtre (Emlak İlan Listesi)",
+      "path": "ilan-filtre",
+      "local": "body",
+      "category": "page-list",
+      "id": "k8il01",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #ffffff)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "pageSize": 6,
+        "sort": "date",
+        "urlState": true,
+        "title": {
+          "tr": "Emlak İlanları",
+          "en": "Property Listings",
+          "ar": "إعلانات العقارات"
+        },
+        "subtitle": {
+          "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
+          "en": "Filter, sort and compare properties for sale and for rent.",
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+        },
+        "searchLabel": {
+          "tr": "İlan ara",
+          "en": "Search listings",
+          "ar": "ابحث في الإعلانات"
+        },
+        "searchPlaceholder": {
+          "tr": "Semt veya ilan başlığı…",
+          "en": "District or listing title…",
+          "ar": "الحي أو عنوان الإعلان…"
+        },
+        "dealGroupLabel": {
+          "tr": "İşlem türü",
+          "en": "Deal type",
+          "ar": "نوع الصفقة"
+        },
+        "dealAll": {
+          "tr": "Tümü",
+          "en": "All",
+          "ar": "الكل"
+        },
+        "dealSale": {
+          "tr": "Satılık",
+          "en": "For sale",
+          "ar": "للبيع"
+        },
+        "dealRent": {
+          "tr": "Kiralık",
+          "en": "For rent",
+          "ar": "للإيجار"
+        },
+        "filtersTitle": {
+          "tr": "Filtreler",
+          "en": "Filters",
+          "ar": "التصفية"
+        },
+        "typeTitle": {
+          "tr": "Emlak türü",
+          "en": "Property type",
+          "ar": "نوع العقار"
+        },
+        "roomsTitle": {
+          "tr": "Oda sayısı",
+          "en": "Rooms",
+          "ar": "عدد الغرف"
+        },
+        "m2Title": {
+          "tr": "Alan (m²)",
+          "en": "Area (m²)",
+          "ar": "المساحة (م²)"
+        },
+        "priceTitle": {
+          "tr": "Fiyat",
+          "en": "Price",
+          "ar": "السعر"
+        },
+        "districtTitle": {
+          "tr": "Semt",
+          "en": "District",
+          "ar": "الحي"
+        },
+        "districtAll": {
+          "tr": "Tüm semtler",
+          "en": "All districts",
+          "ar": "كل الأحياء"
+        },
+        "minLabel": {
+          "tr": "En az",
+          "en": "Min",
+          "ar": "الحد الأدنى"
+        },
+        "maxLabel": {
+          "tr": "En çok",
+          "en": "Max",
+          "ar": "الحد الأقصى"
+        },
+        "m2Unit": {
+          "tr": "m²",
+          "en": "m²",
+          "ar": "م²"
+        },
+        "sortLabel": {
+          "tr": "Sırala",
+          "en": "Sort by",
+          "ar": "ترتيب حسب"
+        },
+        "sortDate": {
+          "tr": "En yeni",
+          "en": "Newest",
+          "ar": "الأحدث"
+        },
+        "sortPrice": {
+          "tr": "Fiyat: düşükten yükseğe",
+          "en": "Price: low to high",
+          "ar": "السعر: من الأقل إلى الأعلى"
+        },
+        "sortPriceDesc": {
+          "tr": "Fiyat: yüksekten düşüğe",
+          "en": "Price: high to low",
+          "ar": "السعر: من الأعلى إلى الأقل"
+        },
+        "sortM2": {
+          "tr": "Alan: büyükten küçüğe",
+          "en": "Area: large to small",
+          "ar": "المساحة: من الأكبر إلى الأصغر"
+        },
+        "sortM2Asc": {
+          "tr": "Alan: küçükten büyüğe",
+          "en": "Area: small to large",
+          "ar": "المساحة: من الأصغر إلى الأكبر"
+        },
+        "resetFilters": {
+          "tr": "Filtreleri temizle",
+          "en": "Clear filters",
+          "ar": "مسح عوامل التصفية"
+        },
+        "resultCount": {
+          "tr": {
+            "one": "{n} ilan bulundu",
+            "other": "{n} ilan bulundu"
+          },
+          "en": {
+            "one": "{n} listing found",
+            "other": "{n} listings found"
+          },
+          "ar": {
+            "zero": "لم يتم العثور على إعلانات",
+            "one": "تم العثور على إعلان واحد",
+            "two": "تم العثور على إعلانين",
+            "few": "تم العثور على {n} إعلانات",
+            "many": "تم العثور على {n} إعلانًا",
+            "other": "تم العثور على {n} إعلان"
+          }
+        },
+        "photoCount": {
+          "tr": {
+            "one": "{n} fotoğraf",
+            "other": "{n} fotoğraf"
+          },
+          "en": {
+            "one": "{n} photo",
+            "other": "{n} photos"
+          },
+          "ar": {
+            "one": "صورة واحدة",
+            "two": "صورتان",
+            "few": "{n} صور",
+            "many": "{n} صورة",
+            "other": "{n} صورة"
+          }
+        },
+        "noResultTitle": {
+          "tr": "Sonuç bulunamadı",
+          "en": "No results found",
+          "ar": "لم يتم العثور على نتائج"
+        },
+        "noResultText": {
+          "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
+          "en": "Try loosening or clearing your filters.",
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+        },
+        "pagesLabel": {
+          "tr": "Sayfalama",
+          "en": "Pagination",
+          "ar": "التنقل بين الصفحات"
+        },
+        "prevPage": {
+          "tr": "Önceki sayfa",
+          "en": "Previous page",
+          "ar": "الصفحة السابقة"
+        },
+        "nextPage": {
+          "tr": "Sonraki sayfa",
+          "en": "Next page",
+          "ar": "الصفحة التالية"
+        },
+        "pageN": {
+          "tr": "Sayfa {n}",
+          "en": "Page {n}",
+          "ar": "الصفحة {n}"
+        },
+        "permitLabel": {
+          "tr": "Yetki belgesi no",
+          "en": "Authorization certificate no.",
+          "ar": "رقم شهادة التفويض"
+        },
+        "permitDemo": {
+          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
+          "en": "Authorization no.: sample listing (DEMO)",
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+        },
+        "perMonth": {
+          "tr": "/ ay",
+          "en": "/ month",
+          "ar": "/ شهريًا"
+        },
+        "details": {
+          "tr": "İlan detayı",
+          "en": "View listing",
+          "ar": "تفاصيل الإعلان"
+        },
+        "dateLabel": {
+          "tr": "İlan tarihi",
+          "en": "Listed on",
+          "ar": "تاريخ الإعلان"
+        },
+        "demoNote": {
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
+          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+        }
+      },
+      "version": "1.0.0",
+      "icon": "real_estate_agent",
+      "data": {
+        "facets": [
+          "type",
+          "rooms",
+          "m2",
+          "price",
+          "district"
+        ],
+        "typeLabels": {
+          "daire": {
+            "tr": "Daire",
+            "en": "Apartment",
+            "ar": "شقة"
+          },
+          "villa": {
+            "tr": "Villa",
+            "en": "Villa",
+            "ar": "فيلا"
+          },
+          "rezidans": {
+            "tr": "Rezidans",
+            "en": "Residence",
+            "ar": "مجمّع سكني"
+          },
+          "arsa": {
+            "tr": "Arsa",
+            "en": "Land",
+            "ar": "أرض"
+          },
+          "isyeri": {
+            "tr": "İşyeri",
+            "en": "Commercial",
+            "ar": "محل تجاري"
+          }
+        },
+        "listings": [
+          {
+            "id": "ilan-001",
+            "title": {
+              "tr": "Deniz manzaralı 3+1 daire",
+              "en": "3+1 apartment with sea view",
+              "ar": "شقة 3+1 بإطلالة بحرية"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "3+1",
+            "m2": 142,
+            "price": 6850000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Kadıköy",
+              "en": "Kadikoy",
+              "ar": "قاضي كوي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0001",
+            "url": "",
+            "date": "2026-10-24",
+            "badge": {
+              "tr": "Yeni",
+              "en": "New",
+              "ar": "جديد"
+            }
+          },
+          {
+            "id": "ilan-002",
+            "title": {
+              "tr": "Bahçe katı 2+1 kiralık daire",
+              "en": "2+1 garden-floor apartment for rent",
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 95,
+            "price": 38000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Ankara",
+              "en": "Ankara",
+              "ar": "أنقرة"
+            },
+            "district": {
+              "tr": "Çankaya",
+              "en": "Cankaya",
+              "ar": "تشانكايا"
+            },
+            "img": [],
+            "permitNo": "DEMO-06-0002",
+            "url": "",
+            "date": "2026-10-22"
+          },
+          {
+            "id": "ilan-003",
+            "title": {
+              "tr": "Havuzlu müstakil villa",
+              "en": "Detached villa with pool",
+              "ar": "فيلا مستقلة مع مسبح"
+            },
+            "deal": "sale",
+            "type": "villa",
+            "rooms": "5+2",
+            "m2": 320,
+            "price": 18900000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Muğla",
+              "en": "Mugla",
+              "ar": "موغلا"
+            },
+            "district": {
+              "tr": "Bodrum",
+              "en": "Bodrum",
+              "ar": "بودروم"
+            },
+            "img": [],
+            "permitNo": "DEMO-48-0003",
+            "url": "",
+            "date": "2026-10-18"
+          },
+          {
+            "id": "ilan-004",
+            "title": {
+              "tr": "Eşyalı 1+1 kiralık daire",
+              "en": "Furnished 1+1 apartment for rent",
+              "ar": "شقة 1+1 مفروشة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "1+1",
+            "m2": 55,
+            "price": 22500,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Karşıyaka",
+              "en": "Karsiyaka",
+              "ar": "قارشيياكا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0004",
+            "url": "",
+            "date": "2026-10-15"
+          },
+          {
+            "id": "ilan-005",
+            "title": {
+              "tr": "İmarlı satılık arsa",
+              "en": "Zoned plot for sale",
+              "ar": "أرض مخططة للبيع"
+            },
+            "deal": "sale",
+            "type": "arsa",
+            "rooms": "",
+            "m2": 600,
+            "price": 3200000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Urla",
+              "en": "Urla",
+              "ar": "أورلا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0005",
+            "url": "",
+            "date": "2026-10-11"
+          },
+          {
+            "id": "ilan-006",
+            "title": {
+              "tr": "Cadde üstü kiralık dükkân",
+              "en": "Street-front shop for rent",
+              "ar": "محل على الشارع الرئيسي للإيجار"
+            },
+            "deal": "rent",
+            "type": "isyeri",
+            "rooms": "",
+            "m2": 120,
+            "price": 65000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Şişli",
+              "en": "Sisli",
+              "ar": "شيشلي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0006",
+            "url": "",
+            "date": "2026-10-08"
+          },
+          {
+            "id": "ilan-007",
+            "title": {
+              "tr": "Site içinde 2+1 daire",
+              "en": "2+1 apartment in a gated complex",
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 100,
+            "price": 4150000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Bursa",
+              "en": "Bursa",
+              "ar": "بورصة"
+            },
+            "district": {
+              "tr": "Nilüfer",
+              "en": "Nilufer",
+              "ar": "نيلوفر"
+            },
+            "img": [],
+            "permitNo": "DEMO-16-0007",
+            "url": "",
+            "date": "2026-10-05"
+          },
+          {
+            "id": "ilan-008",
+            "title": {
+              "tr": "Merkezi konumda 1+1 rezidans",
+              "en": "1+1 residence in a central location",
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+            },
+            "deal": "sale",
+            "type": "rezidans",
+            "rooms": "1+1",
+            "m2": 70,
+            "price": 5300000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Beşiktaş",
+              "en": "Besiktas",
+              "ar": "بشيكتاش"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0008",
+            "url": "",
+            "date": "2026-10-02"
+          }
+        ]
+      },
+      "index": 3
+    },
+    {
+      "name": "İstatistik Bandı 1",
+      "path": "stats-1",
+      "local": "body",
+      "category": "stats",
+      "id": "k8st01",
+      "desing": {
+        "max": "1200px",
+        "gradient": "linear-gradient(135deg, color-mix(in srgb, var(--mx-site-primary, #2563eb) 42%, #000), color-mix(in srgb, var(--mx-site-primary, #2563eb) 24%, #000))",
+        "numbercolor": "#ffffff",
+        "labelcolor": "rgba(255,255,255,.88)",
+        "iconsize": "56px",
+        "iconbox": "88px",
+        "stil": ""
+      },
+      "version": "1.0.0",
+      "icon": "monitoring",
+      "data": [
+        {
+          "number": 150,
+          "suffix": "+",
+          "label": {
+            "tr": "Tamamlanan Proje",
+            "en": "Completed Projects",
+            "ar": "مشروع منجز"
+          },
+          "icon": "task_alt"
+        },
+        {
+          "number": 50,
+          "suffix": "+",
+          "label": {
+            "tr": "Mutlu Müşteri",
+            "en": "Happy Customers",
+            "ar": "عميل سعيد"
+          },
+          "icon": "sentiment_satisfied"
+        },
+        {
+          "number": 10,
+          "suffix": "+",
+          "label": {
+            "tr": "Yıllık Deneyim",
+            "en": "Years of Experience",
+            "ar": "سنوات من الخبرة"
+          },
+          "icon": "workspace_premium"
+        },
+        {
+          "number": 24,
+          "suffix": "/7",
+          "label": {
+            "tr": "Destek",
+            "en": "Support",
+            "ar": "الدعم"
+          },
+          "icon": "support_agent"
+        }
+      ],
+      "index": 4
+    },
+    {
+      "name": "Ekip 1",
+      "path": "team-1",
+      "local": "body",
+      "category": "team",
+      "id": "k8tm01",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "badge": {
+          "tr": "Ekip",
+          "en": "Team",
+          "ar": "الفريق"
+        },
+        "title": {
+          "tr": "Danışmanlarımız",
+          "en": "Our advisors",
+          "ar": "مستشارونا"
+        },
+        "description": {
+          "tr": "Alanında deneyimli ekibimiz projelerinize değer katmak için burada.",
+          "en": "Our experienced team is here to add value to your projects.",
+          "ar": "فريقنا ذو الخبرة هنا ليضيف قيمة إلى مشاريعك."
+        },
+        "accentText": "#ffffff"
+      },
+      "version": "1.0.0",
+      "icon": "groups",
+      "data": [
+        {
+          "name": "Ad Soyad",
+          "role": {
+            "tr": "Kurucu / CEO",
+            "en": "Founder / CEO",
+            "ar": "المؤسس / الرئيس التنفيذي"
+          },
+          "bio": {
+            "tr": "10+ yıllık sektör deneyimi ile strateji ve yönetim.",
+            "en": "Strategy and management with 10+ years of industry experience.",
+            "ar": "الاستراتيجية والإدارة بخبرة تتجاوز 10 سنوات في القطاع."
+          },
+          "img": ""
+        },
+        {
+          "name": "Ad Soyad",
+          "role": {
+            "tr": "Tasarım Direktörü",
+            "en": "Design Director",
+            "ar": "مدير التصميم"
+          },
+          "bio": {
+            "tr": "Marka kimliği ve kullanıcı deneyimi tasarımı.",
+            "en": "Brand identity and user experience design.",
+            "ar": "تصميم هوية العلامة التجارية وتجربة المستخدم."
+          },
+          "img": ""
+        },
+        {
+          "name": "Ad Soyad",
+          "role": {
+            "tr": "Yazılım Geliştirici",
+            "en": "Software Developer",
+            "ar": "مطوّر برمجيات"
+          },
+          "bio": {
+            "tr": "Modern web teknolojileri ile ölçeklenebilir çözümler.",
+            "en": "Scalable solutions with modern web technologies.",
+            "ar": "حلول قابلة للتوسّع بتقنيات الويب الحديثة."
+          },
+          "img": ""
+        }
+      ],
+      "index": 5
+    },
+    {
+      "name": "Footer 3",
+      "path": "footer-3",
+      "local": "footer",
+      "category": "footer",
+      "id": "k8ft01",
+      "desing": {
+        "showlang": true,
+        "bgcolor": "var(--mx-site-surface-2, #f1f1ee)",
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "minimal_design": true,
+        "social_media": false,
+        "logo_maxh": "60px",
+        "logo_plate": false,
+        "contact_line": "auto",
+        "logoDark": "",
+        "duzen": "",
+        "slogan": "",
+        "ikinciSutun": "",
+        "iletisimNot": ""
+      },
+      "version": "1.0.0",
+      "icon": "widgets",
+      "data": [],
+      "index": 6
+    },
+    {
+      "name": "İletişim",
+      "path": "contact-3",
+      "local": "body",
+      "category": "contact",
+      "id": "k8ct01",
+      "desing": {
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "name": {
+          "tr": "Bize Ulaşın",
+          "en": "Contact Us",
+          "ar": "تواصل معنا"
+        },
+        "margin": "30px 0px 30px 0px",
+        "linkcolor": "var(--mx-site-primary, #2563eb)",
+        "stil": ""
+      },
+      "version": "1.0.0",
+      "icon": "contact_mail",
+      "data": [
+        {
+          "icon": "phone",
+          "text": "+90",
+          "url": ""
+        },
+        {
+          "icon": "email",
+          "text": ""
+        },
+        {
+          "icon": "map",
+          "text": ""
+        }
+      ],
+      "index": 7
+    },
+    {
+      "name": "Maps",
+      "path": "map-2",
+      "local": "body",
+      "category": "map",
+      "id": "k8mp01",
+      "desing": {
+        "height": "200px",
+        "opacity": "0.5",
+        "backgroundcolor": "#ffffff",
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "img": "map.png",
+        "externalUrl": "",
+        "margin": "0px 0px 0px 0px"
+      },
+      "version": "1.0.0",
+      "icon": "widgets",
+      "index": 8
+    },
+    {
+      "name": "Tanıtım Modülü",
+      "path": "module-1",
+      "local": "body",
+      "category": "module",
+      "id": "k8in01",
+      "desing": {
+        "name": {
+          "tr": "Hakkımızda",
+          "en": "About us",
+          "ar": "من نحن"
+        },
+        "description": {
+          "tr": "Bu sayfa bir tema örneğidir; içerik demo üretiminde doldurulur.",
+          "en": "This page is a theme sample; its content is filled in during demo production.",
+          "ar": "هذه الصفحة نموذج للقالب؛ يُملأ محتواها عند إنتاج العرض التجريبي."
+        },
+        "name2": {
+          "tr": "Vizyonumuz",
+          "en": "Our Vision",
+          "ar": "رؤيتنا"
+        },
+        "spot2": {
+          "tr": "Sektörümüzde yenilikçi yaklaşımlarla öncü olmak.",
+          "en": "To lead our industry with innovative approaches.",
+          "ar": "أن نكون روّادًا في قطاعنا بأساليب مبتكرة."
+        },
+        "icon2": "visibility",
+        "name3": {
+          "tr": "Misyonumuz",
+          "en": "Our Mission",
+          "ar": "مهمتنا"
+        },
+        "spot3": {
+          "tr": "İhtiyaç duyulan çözümleri hızlı ve şeffaf sunmak.",
+          "en": "Deliver needed solutions quickly and transparently.",
+          "ar": "تقديم الحلول المطلوبة بسرعة وشفافية."
+        },
+        "icon3": "flag",
+        "img": "index.jpg",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
+        "fontcolor": "var(--mx-site-text, #1b1b1b)",
+        "margintop": "20",
+        "marginbotton": "20",
+        "title": {
+          "tr": "Kurumsal",
+          "en": "Corporate",
+          "ar": "المؤسسة"
+        },
+        "stil": ""
+      },
+      "version": "1.1.0",
+      "icon": "business",
+      "index": 9
+    },
+    {
+      "name": "İlan Filtre (Emlak İlan Listesi)",
+      "path": "ilan-filtre",
+      "local": "body",
+      "category": "page-list",
+      "id": "k8il02",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #ffffff)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "pageSize": 6,
+        "sort": "date",
+        "urlState": true,
+        "title": {
+          "tr": "Emlak İlanları",
+          "en": "Property Listings",
+          "ar": "إعلانات العقارات"
+        },
+        "subtitle": {
+          "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
+          "en": "Filter, sort and compare properties for sale and for rent.",
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+        },
+        "searchLabel": {
+          "tr": "İlan ara",
+          "en": "Search listings",
+          "ar": "ابحث في الإعلانات"
+        },
+        "searchPlaceholder": {
+          "tr": "Semt veya ilan başlığı…",
+          "en": "District or listing title…",
+          "ar": "الحي أو عنوان الإعلان…"
+        },
+        "dealGroupLabel": {
+          "tr": "İşlem türü",
+          "en": "Deal type",
+          "ar": "نوع الصفقة"
+        },
+        "dealAll": {
+          "tr": "Tümü",
+          "en": "All",
+          "ar": "الكل"
+        },
+        "dealSale": {
+          "tr": "Satılık",
+          "en": "For sale",
+          "ar": "للبيع"
+        },
+        "dealRent": {
+          "tr": "Kiralık",
+          "en": "For rent",
+          "ar": "للإيجار"
+        },
+        "filtersTitle": {
+          "tr": "Filtreler",
+          "en": "Filters",
+          "ar": "التصفية"
+        },
+        "typeTitle": {
+          "tr": "Emlak türü",
+          "en": "Property type",
+          "ar": "نوع العقار"
+        },
+        "roomsTitle": {
+          "tr": "Oda sayısı",
+          "en": "Rooms",
+          "ar": "عدد الغرف"
+        },
+        "m2Title": {
+          "tr": "Alan (m²)",
+          "en": "Area (m²)",
+          "ar": "المساحة (م²)"
+        },
+        "priceTitle": {
+          "tr": "Fiyat",
+          "en": "Price",
+          "ar": "السعر"
+        },
+        "districtTitle": {
+          "tr": "Semt",
+          "en": "District",
+          "ar": "الحي"
+        },
+        "districtAll": {
+          "tr": "Tüm semtler",
+          "en": "All districts",
+          "ar": "كل الأحياء"
+        },
+        "minLabel": {
+          "tr": "En az",
+          "en": "Min",
+          "ar": "الحد الأدنى"
+        },
+        "maxLabel": {
+          "tr": "En çok",
+          "en": "Max",
+          "ar": "الحد الأقصى"
+        },
+        "m2Unit": {
+          "tr": "m²",
+          "en": "m²",
+          "ar": "م²"
+        },
+        "sortLabel": {
+          "tr": "Sırala",
+          "en": "Sort by",
+          "ar": "ترتيب حسب"
+        },
+        "sortDate": {
+          "tr": "En yeni",
+          "en": "Newest",
+          "ar": "الأحدث"
+        },
+        "sortPrice": {
+          "tr": "Fiyat: düşükten yükseğe",
+          "en": "Price: low to high",
+          "ar": "السعر: من الأقل إلى الأعلى"
+        },
+        "sortPriceDesc": {
+          "tr": "Fiyat: yüksekten düşüğe",
+          "en": "Price: high to low",
+          "ar": "السعر: من الأعلى إلى الأقل"
+        },
+        "sortM2": {
+          "tr": "Alan: büyükten küçüğe",
+          "en": "Area: large to small",
+          "ar": "المساحة: من الأكبر إلى الأصغر"
+        },
+        "sortM2Asc": {
+          "tr": "Alan: küçükten büyüğe",
+          "en": "Area: small to large",
+          "ar": "المساحة: من الأصغر إلى الأكبر"
+        },
+        "resetFilters": {
+          "tr": "Filtreleri temizle",
+          "en": "Clear filters",
+          "ar": "مسح عوامل التصفية"
+        },
+        "resultCount": {
+          "tr": {
+            "one": "{n} ilan bulundu",
+            "other": "{n} ilan bulundu"
+          },
+          "en": {
+            "one": "{n} listing found",
+            "other": "{n} listings found"
+          },
+          "ar": {
+            "zero": "لم يتم العثور على إعلانات",
+            "one": "تم العثور على إعلان واحد",
+            "two": "تم العثور على إعلانين",
+            "few": "تم العثور على {n} إعلانات",
+            "many": "تم العثور على {n} إعلانًا",
+            "other": "تم العثور على {n} إعلان"
+          }
+        },
+        "photoCount": {
+          "tr": {
+            "one": "{n} fotoğraf",
+            "other": "{n} fotoğraf"
+          },
+          "en": {
+            "one": "{n} photo",
+            "other": "{n} photos"
+          },
+          "ar": {
+            "one": "صورة واحدة",
+            "two": "صورتان",
+            "few": "{n} صور",
+            "many": "{n} صورة",
+            "other": "{n} صورة"
+          }
+        },
+        "noResultTitle": {
+          "tr": "Sonuç bulunamadı",
+          "en": "No results found",
+          "ar": "لم يتم العثور على نتائج"
+        },
+        "noResultText": {
+          "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
+          "en": "Try loosening or clearing your filters.",
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+        },
+        "pagesLabel": {
+          "tr": "Sayfalama",
+          "en": "Pagination",
+          "ar": "التنقل بين الصفحات"
+        },
+        "prevPage": {
+          "tr": "Önceki sayfa",
+          "en": "Previous page",
+          "ar": "الصفحة السابقة"
+        },
+        "nextPage": {
+          "tr": "Sonraki sayfa",
+          "en": "Next page",
+          "ar": "الصفحة التالية"
+        },
+        "pageN": {
+          "tr": "Sayfa {n}",
+          "en": "Page {n}",
+          "ar": "الصفحة {n}"
+        },
+        "permitLabel": {
+          "tr": "Yetki belgesi no",
+          "en": "Authorization certificate no.",
+          "ar": "رقم شهادة التفويض"
+        },
+        "permitDemo": {
+          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
+          "en": "Authorization no.: sample listing (DEMO)",
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+        },
+        "perMonth": {
+          "tr": "/ ay",
+          "en": "/ month",
+          "ar": "/ شهريًا"
+        },
+        "details": {
+          "tr": "İlan detayı",
+          "en": "View listing",
+          "ar": "تفاصيل الإعلان"
+        },
+        "dateLabel": {
+          "tr": "İlan tarihi",
+          "en": "Listed on",
+          "ar": "تاريخ الإعلان"
+        },
+        "demoNote": {
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
+          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+        }
+      },
+      "version": "1.0.0",
+      "icon": "real_estate_agent",
+      "data": {
+        "facets": [
+          "type",
+          "rooms",
+          "m2",
+          "price",
+          "district"
+        ],
+        "typeLabels": {
+          "daire": {
+            "tr": "Daire",
+            "en": "Apartment",
+            "ar": "شقة"
+          },
+          "villa": {
+            "tr": "Villa",
+            "en": "Villa",
+            "ar": "فيلا"
+          },
+          "rezidans": {
+            "tr": "Rezidans",
+            "en": "Residence",
+            "ar": "مجمّع سكني"
+          },
+          "arsa": {
+            "tr": "Arsa",
+            "en": "Land",
+            "ar": "أرض"
+          },
+          "isyeri": {
+            "tr": "İşyeri",
+            "en": "Commercial",
+            "ar": "محل تجاري"
+          }
+        },
+        "listings": [
+          {
+            "id": "ilan-001",
+            "title": {
+              "tr": "Deniz manzaralı 3+1 daire",
+              "en": "3+1 apartment with sea view",
+              "ar": "شقة 3+1 بإطلالة بحرية"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "3+1",
+            "m2": 142,
+            "price": 6850000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Kadıköy",
+              "en": "Kadikoy",
+              "ar": "قاضي كوي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0001",
+            "url": "",
+            "date": "2026-10-24",
+            "badge": {
+              "tr": "Yeni",
+              "en": "New",
+              "ar": "جديد"
+            }
+          },
+          {
+            "id": "ilan-002",
+            "title": {
+              "tr": "Bahçe katı 2+1 kiralık daire",
+              "en": "2+1 garden-floor apartment for rent",
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 95,
+            "price": 38000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Ankara",
+              "en": "Ankara",
+              "ar": "أنقرة"
+            },
+            "district": {
+              "tr": "Çankaya",
+              "en": "Cankaya",
+              "ar": "تشانكايا"
+            },
+            "img": [],
+            "permitNo": "DEMO-06-0002",
+            "url": "",
+            "date": "2026-10-22"
+          },
+          {
+            "id": "ilan-003",
+            "title": {
+              "tr": "Havuzlu müstakil villa",
+              "en": "Detached villa with pool",
+              "ar": "فيلا مستقلة مع مسبح"
+            },
+            "deal": "sale",
+            "type": "villa",
+            "rooms": "5+2",
+            "m2": 320,
+            "price": 18900000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Muğla",
+              "en": "Mugla",
+              "ar": "موغلا"
+            },
+            "district": {
+              "tr": "Bodrum",
+              "en": "Bodrum",
+              "ar": "بودروم"
+            },
+            "img": [],
+            "permitNo": "DEMO-48-0003",
+            "url": "",
+            "date": "2026-10-18"
+          },
+          {
+            "id": "ilan-004",
+            "title": {
+              "tr": "Eşyalı 1+1 kiralık daire",
+              "en": "Furnished 1+1 apartment for rent",
+              "ar": "شقة 1+1 مفروشة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "1+1",
+            "m2": 55,
+            "price": 22500,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Karşıyaka",
+              "en": "Karsiyaka",
+              "ar": "قارشيياكا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0004",
+            "url": "",
+            "date": "2026-10-15"
+          },
+          {
+            "id": "ilan-005",
+            "title": {
+              "tr": "İmarlı satılık arsa",
+              "en": "Zoned plot for sale",
+              "ar": "أرض مخططة للبيع"
+            },
+            "deal": "sale",
+            "type": "arsa",
+            "rooms": "",
+            "m2": 600,
+            "price": 3200000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Urla",
+              "en": "Urla",
+              "ar": "أورلا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0005",
+            "url": "",
+            "date": "2026-10-11"
+          },
+          {
+            "id": "ilan-006",
+            "title": {
+              "tr": "Cadde üstü kiralık dükkân",
+              "en": "Street-front shop for rent",
+              "ar": "محل على الشارع الرئيسي للإيجار"
+            },
+            "deal": "rent",
+            "type": "isyeri",
+            "rooms": "",
+            "m2": 120,
+            "price": 65000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Şişli",
+              "en": "Sisli",
+              "ar": "شيشلي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0006",
+            "url": "",
+            "date": "2026-10-08"
+          },
+          {
+            "id": "ilan-007",
+            "title": {
+              "tr": "Site içinde 2+1 daire",
+              "en": "2+1 apartment in a gated complex",
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 100,
+            "price": 4150000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Bursa",
+              "en": "Bursa",
+              "ar": "بورصة"
+            },
+            "district": {
+              "tr": "Nilüfer",
+              "en": "Nilufer",
+              "ar": "نيلوفر"
+            },
+            "img": [],
+            "permitNo": "DEMO-16-0007",
+            "url": "",
+            "date": "2026-10-05"
+          },
+          {
+            "id": "ilan-008",
+            "title": {
+              "tr": "Merkezi konumda 1+1 rezidans",
+              "en": "1+1 residence in a central location",
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+            },
+            "deal": "sale",
+            "type": "rezidans",
+            "rooms": "1+1",
+            "m2": 70,
+            "price": 5300000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Beşiktaş",
+              "en": "Besiktas",
+              "ar": "بشيكتاش"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0008",
+            "url": "",
+            "date": "2026-10-02"
+          }
+        ]
+      },
+      "index": 10
+    },
+    {
+      "name": "Demo Kredi Şeridi",
+      "description": "Demo sitelerin alt bilgisinde duran kredi şeridi: «Bu demo Webyapar tarafından hazırlanmıştır — Bu temayı iste». Marka adı çevrilmez (Latin, dir=ltr izole), bağlantı demo adına göre webyapar.com/temalar#<slug>. Üç dil (TR/EN/AR), mantıksal CSS (RTL), mobilde sarar, reduced-motion'a saygılı.",
+      "version": "1.0.0",
+      "icon": "campaign",
+      "category": "demo",
+      "tags": [
+        "demo",
+        "footer",
+        "kredi",
+        "rtl"
+      ],
+      "desing": {
+        "href": "https://webyapar.com/temalar#yuzme-2",
+        "brand": "Webyapar",
+        "text": {
+          "tr": "Bu demo {brand} tarafından hazırlanmıştır —",
+          "en": "This demo was prepared by {brand} —",
+          "ar": "تم إعداد هذا العرض التجريبي بواسطة {brand} —"
+        },
+        "ctaText": {
+          "tr": "Bu temayı iste",
+          "en": "Get this theme",
+          "ar": "اطلب هذا القالب"
+        },
+        "newTabText": {
+          "tr": "(yeni sekmede açılır)",
+          "en": "(opens in a new tab)",
+          "ar": "(يفتح في علامة تبويب جديدة)"
+        },
+        "ariaLabel": {
+          "tr": "Demo bilgisi",
+          "en": "Demo credit",
+          "ar": "معلومات العرض التجريبي"
+        }
+      },
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "n9159n",
+      "path": "demo-kredi",
+      "local": "footer",
+      "data": [],
+      "index": 11
+    },
+    {
+      "name": "Üst Alt Çubuk — mobilde ekranın altında sabit sekme çubuğu",
+      "description": "Geniş ekranda logo, menü, dil ve düğme tek satır. Telefonda menü başparmak bölgesine iner: ekranın altında sabit, ikonlu ilk dört sayfa + «Menü» sekmesi; Menü alttan kayan bir sayfa (sheet) açar: iki sütun sayfa kutuları, telefon, e-posta, dil. JS yoksa üstte sarılan liste. Hamburger üstte değil, uygulamalardaki gibi altta sekme çubuğu: tek elle kullanım, sayfalar her an görünür; menü alttan açılan sayfa. Sayfalar site sayfalarından, dil seçici {{langbar}}, logo {{logo}}. Mobil menü erişilebilir (aria-expanded, Esc, odak). Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "version": "1.0.0",
+      "icon": "bottom_navigation",
+      "category": "menu",
+      "subCategory": "bottom-tab-bar",
+      "tags": [
+        "menu",
+        "bottom-nav",
+        "tab-bar",
+        "bottom-sheet",
+        "mobile-first",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "0px",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "cta_ad": {
+          "tr": "Kayıt",
+          "en": "Book",
+          "ar": "تسجيل"
+        },
+        "cta_url": "teklif-al",
+        "tel": "+90 342 020 05 15",
+        "logoimg": "",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "logoH": "44px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "logo_acik": "logo-acik.svg",
+        "logo_h": "44px",
+        "cta": {
+          "tr": "Teklif al",
+          "en": "Get a quote",
+          "ar": "اطلب عرض سعر"
+        }
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "name": "ek bağlantı adı (dil sözlüğü)",
+          "url": "iç yol ya da dış adres (dış adres yeni sekmede)"
+        }
+      },
+      "id": "fuik6j",
+      "path": "ust-alt-cubuk",
+      "local": "header",
+      "index": 12
+    },
+    {
+      "name": "Açılış Gösterge — dolan halka kadranı, canlı doluluk oranı, durum kartları",
+      "description": "Bir yanda üst etiket, h1, metin, düğmeler ve nabız atan «canlı» rozeti; diğer yanda kart içinde büyük halka kadran: oran (0–100) halka dolgusu olarak girişte 0'dan dolar (CSS @property), çevresinde çentik halkası, ortada sayfa dilinde yüzde (Intl), oran_metin ve oran_alt; kadranın altında maddeler ikonlu durum kartları. Oran yoksa yalnız kartlar. sayac-gosterge sayaç bölümüdür, acilis-istatistik-serit sayıları yatay şeride dizer; bu modül açılışın odağına tek bir oran kadranı koyar (conic-gradient halka + çentikler, @property ile dolan oran, Intl yüzde) ve maddeleri kadranın altında durum kartlarına çevirir. Başlık h1, ilk görsel eager. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "speed",
+      "category": "hero",
+      "subCategory": "gauge",
+      "tags": [
+        "hero",
+        "gauge",
+        "percent",
+        "live",
+        "dashboard",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Yüzme okulu · 4 yaş ve üzeri · Gaziantep",
+          "en": "Swim school · age 4 and up · Gaziantep",
+          "ar": "مدرسة سباحة · من عمر 4 سنوات · غازي عنتاب"
+        },
+        "baslik": {
+          "tr": "Bu haftanın kulvarında yerinizi ayırın",
+          "en": "Save your place in this week’s lane",
+          "ar": "احجز مكانك في ممر هذا الأسبوع"
+        },
+        "metin": {
+          "tr": "Ders ve günü seçin, talebiniz WhatsApp’ta hazır açılsın; eğitmen arayıp onaylasın. Her seansta havuz başında sertifikalı cankurtaran bulunur; ilk derste kısa bir su alıştırma değerlendirmesi yapılır.",
+          "en": "Choose a class and a day, your request opens ready in WhatsApp and a coach calls to confirm. A certified lifeguard is poolside at every session; the first lesson starts with a short water-confidence check.",
+          "ar": "اختر الحصة واليوم، فيُفتح طلبك جاهزًا في واتساب ويتصل المدرب للتأكيد. يوجد منقذ معتمد على حافة المسبح في كل حصة، وتبدأ الحصة الأولى بتقييم قصير للتأقلم مع الماء."
+        },
+        "img": "/img/spor-havuz.webp",
+        "img2": "",
+        "video": "",
+        "poster": "",
+        "alt": {
+          "tr": "Kulvar halatlarıyla ayrılmış kapalı yüzme havuzu",
+          "en": "Indoor swimming pool divided by lane ropes",
+          "ar": "مسبح داخلي مقسّم بحبال الممرات"
+        },
+        "cta_ad": {
+          "tr": "Seans seç",
+          "en": "Pick a session",
+          "ar": "اختر حصة"
+        },
+        "cta_url": "teklif-al",
+        "cta2_ad": {
+          "tr": "Ücretler",
+          "en": "Fees",
+          "ar": "الرسوم"
+        },
+        "cta2_url": "hizmetler",
+        "rozet_ikon": "thermostat",
+        "rozet_deger": "28 °C",
+        "rozet_metin": {
+          "tr": "Havuz suyu",
+          "en": "Pool water",
+          "ar": "ماء المسبح"
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "oran": 72,
+        "oran_metin": {
+          "tr": "Bu haftanın kontenjanı",
+          "en": "This week’s places",
+          "ar": "مقاعد هذا الأسبوع"
+        },
+        "oran_alt": {
+          "tr": "86 / 120 yer dolu (kurgusal)",
+          "en": "86 / 120 places taken (fictional)",
+          "ar": "86 / 120 مقعدًا محجوزًا (افتراضي)"
+        },
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "yukseklik": 82,
+        "eyebrow": "",
+        "title": "",
+        "cta1": "",
+        "cta1_url": "teklif-al",
+        "cta2": "",
+        "scroll_label": {
+          "tr": "Aşağı kaydır",
+          "en": "Scroll down",
+          "ar": "انزل للأسفل"
+        }
+      },
+      "data": [
+        {
+          "ikon": "support",
+          "metin": {
+            "tr": "Her seansta cankurtaran",
+            "en": "A lifeguard at every session",
+            "ar": "منقذ في كل حصة"
+          }
+        },
+        {
+          "ikon": "groups",
+          "metin": {
+            "tr": "En çok 8 kişilik gruplar",
+            "en": "Groups of eight at most",
+            "ar": "مجموعات من ثمانية كحد أقصى"
+          }
+        },
+        {
+          "ikon": "child_care",
+          "metin": {
+            "tr": "4 yaştan itibaren",
+            "en": "From age 4",
+            "ar": "من عمر 4 سنوات"
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data",
+        "alanlar": {
+          "ikon": "madde ikonu (Material Symbols)",
+          "deger": "sayı/değer (ör. 1.200+, dil sözlüğü olabilir)",
+          "metin": "madde metni (dil sözlüğü)",
+          "img": "madde görseli (mozaik yerleşimlerde)",
+          "url": "madde bağlantısı"
+        }
+      },
+      "id": "tvg95w",
+      "path": "acilis-gosterge",
+      "local": "body",
+      "index": 13
+    },
+    {
+      "name": "Sayaç Termometre — civası oranı kadar yükselen cam tüpler",
+      "description": "Her rakamın yanında dikey bir cam termometre: hazne (ampul), çentikli cetvel ve oran (max / % / en büyük) kadar yükselen civa sütunu; görünür olunca civa dipten yükselir, hover'da hazne ısınır (hale). Rakam, etiket ve not tüpün yanındaki okuma kolonunda; mobilde tüp üstte, okuma altta. sayac-cubuk yatay çubuk, sayac-dolgu karo dolumu, sayac-sutun-grafik ızgara üstünde sütun çizer; bu modül her rakamı kendi dikey ölçü aletine (cam tüp + hazne + çentikli cetvel) bağlar — oran bir sıcaklık/nem okuması gibi okunur, yerleşim tüp | okuma kolonu iskeletidir. Sayılar sayfa diliyle biçimlenir (Intl), metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "thermostat",
+      "category": "stats",
+      "subCategory": "thermometer",
+      "tags": [
+        "stats",
+        "thermometer",
+        "gauge",
+        "vertical",
+        "fill",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Havuz bugün",
+          "en": "The pool today",
+          "ar": "المسبح اليوم"
+        },
+        "baslik": {
+          "tr": "Su ve salon ölçümleri",
+          "en": "Water and hall readings",
+          "ar": "قياسات الماء والقاعة"
+        },
+        "metin": {
+          "tr": "Her sabah ilk seanstan önce ölçülür ve panoya yazılır. Değerler kurgusaldır.",
+          "en": "Measured every morning before the first session and posted on the board. Values are fictional.",
+          "ar": "تُقاس كل صباح قبل الحصة الأولى وتُكتب على اللوحة. القيم افتراضية."
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "title": {
+          "tr": "Su ve salon ölçümleri",
+          "en": "Water and hall readings",
+          "ar": "قياسات الماء والقاعة"
+        },
+        "description": {
+          "tr": "İçerik, fiyatlar ve doluluk kurgusaldır (demo).",
+          "en": "Content, prices and occupancy are fictional (demo).",
+          "ar": "المحتوى والأسعار ونسب الإشغال افتراضية (عرض تجريبي)."
+        }
+      },
+      "data": [
+        {
+          "sayi": 28,
+          "sonek": " °C",
+          "etiket": {
+            "tr": "Büyük havuz",
+            "en": "Main pool",
+            "ar": "المسبح الكبير"
+          },
+          "metin": {
+            "tr": "25 m, 6 kulvar",
+            "en": "25 m, 6 lanes",
+            "ar": "25 م، 6 ممرات"
+          },
+          "ikon": "pool",
+          "max": 40,
+          "ondalik": 0
+        },
+        {
+          "sayi": 31,
+          "sonek": " °C",
+          "etiket": {
+            "tr": "Çocuk havuzu",
+            "en": "Kids’ pool",
+            "ar": "مسبح الأطفال"
+          },
+          "metin": {
+            "tr": "90 cm derinlik",
+            "en": "90 cm deep",
+            "ar": "عمق 90 سم"
+          },
+          "ikon": "child_care",
+          "max": 40,
+          "ondalik": 0
+        },
+        {
+          "sayi": 29,
+          "sonek": " °C",
+          "etiket": {
+            "tr": "Salon havası",
+            "en": "Hall air",
+            "ar": "هواء القاعة"
+          },
+          "metin": {
+            "tr": "Sudan 1–2 °C sıcak tutulur",
+            "en": "Kept 1–2 °C above the water",
+            "ar": "يُحافَظ عليه أدفأ من الماء بدرجة أو درجتين"
+          },
+          "ikon": "thermostat",
+          "max": 40,
+          "ondalik": 0
+        },
+        {
+          "sayi": 55,
+          "onek": "%",
+          "etiket": {
+            "tr": "Nem",
+            "en": "Humidity",
+            "ar": "الرطوبة"
+          },
+          "metin": {
+            "tr": "Havalandırma sürekli açık",
+            "en": "Ventilation always on",
+            "ar": "التهوية تعمل دائمًا"
+          },
+          "ikon": "humidity_mid",
+          "max": 100,
+          "ondalik": 0
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "sayi": "sayı (zorunlu; 1200 · \"4.9\")",
+          "onek": "önek (dil sözlüğü; ör. «%»)",
+          "sonek": "sonek (dil sözlüğü; ör. «+», «/5»)",
+          "etiket": "etiket (dil sözlüğü, zorunlu)",
+          "metin": "kısa not (dil sözlüğü)",
+          "ikon": "Material Symbols adı",
+          "ondalik": "ondalık basamak (yoksa sayıdan)",
+          "max": "oran tavanı (halka/çubuk/dolgu; yoksa % → 100, değilse listedeki en büyük)"
+        }
+      },
+      "id": "5pg58j",
+      "path": "sayac-termometre",
+      "local": "body",
+      "index": 14
+    },
+    {
+      "name": "Ekip Vardiya Çizelgesi — saat ekseninde mesai çubukları ve «şu an» çizgisi",
+      "description": "Üstte saat ekseni, her satırda kişi (küçük portre, ad, unvan) ve yatay bir zaman izinde vardiya çubukları (bölünmüş vardiya ve gece devri dahil). Yerel saat eksen içindeyse tüm izleri kesen «şu an» çizgisi ve saat etiketi çıkar, o an vardiyada olanın yanında nabız noktası yanar. Veri ek alanı: `vardiya` (\"08:00-16:00\" ya da dizi). Zaman ekseni (Gantt) iskeleti: ekip-calisma-gunu haftanın gününe göre çip süzgeci + 7 günlük şerit kurarken burada tek günün saatleri orantılı çubuklarla çizilir ve canlı «şu an» çizgisi kimin görevde olduğunu gösterir; kart/ızgara yok, satır + iz düzeni. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "view_timeline",
+      "category": "team",
+      "subCategory": "shift-timeline",
+      "tags": [
+        "team",
+        "shift",
+        "timeline",
+        "now-line",
+        "schedule",
+        "interactive",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Havuz başı",
+          "en": "Poolside",
+          "ar": "على حافة المسبح"
+        },
+        "baslik": {
+          "tr": "Bugün havuzda kim var?",
+          "en": "Who is at the pool today?",
+          "ar": "من في المسبح اليوم؟"
+        },
+        "metin": {
+          "tr": "Eğitmen ve cankurtaran vardiyaları; açık saatlerin tamamında en az bir cankurtaran görevdedir. Kurgusal profiller.",
+          "en": "Coach and lifeguard shifts; at least one lifeguard is on duty during all opening hours. Fictional profiles.",
+          "ar": "مناوبات المدربين والمنقذين؛ يوجد منقذ واحد على الأقل طوال ساعات العمل. ملفات افتراضية."
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "simdiEtiket": {
+          "tr": "Şu an",
+          "en": "Now",
+          "ar": "الآن"
+        },
+        "mesaideEtiket": {
+          "tr": "Havuzda",
+          "en": "On deck",
+          "ar": "في المسبح"
+        },
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "badge": {
+          "tr": "Havuz başı",
+          "en": "Poolside",
+          "ar": "على حافة المسبح"
+        },
+        "title": {
+          "tr": "Bugün havuzda kim var?",
+          "en": "Who is at the pool today?",
+          "ar": "من في المسبح اليوم؟"
+        },
+        "description": {
+          "tr": "İçerik, fiyatlar ve doluluk kurgusaldır (demo).",
+          "en": "Content, prices and occupancy are fictional (demo).",
+          "ar": "المحتوى والأسعار ونسب الإشغال افتراضية (عرض تجريبي)."
+        }
+      },
+      "data": [
+        {
+          "ad": "Selin Aras",
+          "unvan": {
+            "tr": "Baş eğitmen",
+            "en": "Head coach",
+            "ar": "المدربة الرئيسية"
+          },
+          "metin": {
+            "tr": "Yetişkin teknik grubu (kurgusal profil).",
+            "en": "Adult technique group (fictional profile).",
+            "ar": "مجموعة تقنيات الكبار (ملف افتراضي)."
+          },
+          "bolum": {
+            "tr": "Büyük havuz",
+            "en": "Main pool",
+            "ar": "المسبح الكبير"
+          },
+          "vardiya": [
+            "07:00-12:00",
+            "17:00-21:00"
+          ]
+        },
+        {
+          "ad": "Kaan Demir",
+          "unvan": {
+            "tr": "Çocuk eğitmeni",
+            "en": "Kids’ coach",
+            "ar": "مدرب الأطفال"
+          },
+          "metin": {
+            "tr": "Su alıştırma ve başlangıç grupları (kurgusal profil).",
+            "en": "Water confidence and beginner groups (fictional profile).",
+            "ar": "مجموعات التأقلم مع الماء والمبتدئين (ملف افتراضي)."
+          },
+          "bolum": {
+            "tr": "Çocuk havuzu",
+            "en": "Kids’ pool",
+            "ar": "مسبح الأطفال"
+          },
+          "vardiya": "13:00-21:00"
+        },
+        {
+          "ad": "Melis Toker",
+          "unvan": {
+            "tr": "Cankurtaran",
+            "en": "Lifeguard",
+            "ar": "منقذة"
+          },
+          "metin": {
+            "tr": "Sabah nöbeti (kurgusal profil).",
+            "en": "Morning shift (fictional profile).",
+            "ar": "المناوبة الصباحية (ملف افتراضي)."
+          },
+          "bolum": {
+            "tr": "Havuz başı",
+            "en": "Poolside",
+            "ar": "حافة المسبح"
+          },
+          "vardiya": "07:00-14:00"
+        },
+        {
+          "ad": "Onur Bal",
+          "unvan": {
+            "tr": "Cankurtaran",
+            "en": "Lifeguard",
+            "ar": "منقذ"
+          },
+          "metin": {
+            "tr": "Akşam nöbeti (kurgusal profil).",
+            "en": "Evening shift (fictional profile).",
+            "ar": "المناوبة المسائية (ملف افتراضي)."
+          },
+          "bolum": {
+            "tr": "Havuz başı",
+            "en": "Poolside",
+            "ar": "حافة المسبح"
+          },
+          "vardiya": "14:00-21:00"
+        },
+        {
+          "ad": "Derya Kaya",
+          "unvan": {
+            "tr": "Yetişkin eğitmeni",
+            "en": "Adult coach",
+            "ar": "مدربة الكبار"
+          },
+          "metin": {
+            "tr": "Yetişkin başlangıç grupları (kurgusal profil).",
+            "en": "Adult beginner groups (fictional profile).",
+            "ar": "مجموعات مبتدئي الكبار (ملف افتراضي)."
+          },
+          "bolum": {
+            "tr": "Büyük havuz",
+            "en": "Main pool",
+            "ar": "المسبح الكبير"
+          },
+          "vardiya": [
+            "07:00-10:00",
+            "18:00-21:00"
+          ]
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "ad": "ad soyad (zorunlu; düz metin ya da dil sözlüğü)",
+          "unvan": "görev / unvan (dil sözlüğü)",
+          "metin": "kısa tanıtım (dil sözlüğü)",
+          "img": "portre görseli (yoksa baş harfler)",
+          "bolum": "bölüm (dil sözlüğü ya da desing.departments id'si)",
+          "eposta": "e-posta (mailto)",
+          "telefon": "telefon (tel:)",
+          "url": "profil sayfası bağlantısı",
+          "social": "[{ ad, url (http(s)/mailto/tel), ikon (Material Symbols) }]"
+        }
+      },
+      "id": "jrj1h9",
+      "path": "ekip-vardiya-cizelgesi",
+      "local": "body",
+      "index": 15
+    },
+    {
+      "name": "SSS Kart Destesi — üst üste kartlarda tek soru",
+      "description": "Sorular üst üste duran bir kart destesi: en üstteki kartta sıra rozeti (3 / 6), ikon, büyük soru ve cevap; arkadaki iki kart hafif dönük kenarlarıyla görünür. Önceki/sonraki düğmeleri, noktalar, ok tuşları ve kaydırma ile deste döner (döngülü). JS yokken kartlar alt alta liste. sss-ray yatay kayan kart şeridi (hepsi yan yana), sss-cevir-kart her kartı yerinde çevirir; bu modülde aynı anda tek soru okunur — kartlar aynı ızgara hücresinde üst üste, sıra değişince alttaki kart öne gelir (deste/yığın iskeleti, inert alt kartlar, sayaç + nokta göstergesi). Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Açılırlar yerel <details> (JS'siz). Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "style",
+      "category": "faq",
+      "subCategory": "card-deck",
+      "tags": [
+        "faq",
+        "deck",
+        "stack",
+        "carousel",
+        "interactive",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Sorular",
+          "en": "Questions",
+          "ar": "الأسئلة"
+        },
+        "baslik": {
+          "tr": "İlk dersten önce sorulanlar",
+          "en": "What parents ask before the first lesson",
+          "ar": "ما يُسأل قبل الحصة الأولى"
+        },
+        "metin": {
+          "tr": "Kronik bir rahatsızlık varsa derse başlamadan önce hekiminize danışın.",
+          "en": "If you have a chronic condition, consult your doctor before starting lessons.",
+          "ar": "إذا كانت لديك حالة مزمنة فاستشر طبيبك قبل بدء الحصص."
+        },
+        "tekAcik": "",
+        "ilkAcik": "",
+        "cta_ad": {
+          "tr": "Kayıt formu",
+          "en": "Booking form",
+          "ar": "نموذج التسجيل"
+        },
+        "cta_url": "teklif-al",
+        "bg": "var(--mx-site-text, #111318)",
+        "text": "var(--mx-site-bg, #ffffff)",
+        "muted": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 78%, var(--mx-site-text, #111318))",
+        "kartBg": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 7%, transparent)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 18%, transparent)",
+        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 45%, var(--mx-site-bg, #ffffff))",
+        "accentText": "var(--mx-site-text, #111318)",
+        "vurguBg": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "vurguText": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-bg, #ffffff)",
+        "badge": {
+          "tr": "Sorular",
+          "en": "Questions",
+          "ar": "الأسئلة"
+        },
+        "title": {
+          "tr": "İlk dersten önce sorulanlar",
+          "en": "What parents ask before the first lesson",
+          "ar": "ما يُسأل قبل الحصة الأولى"
+        },
+        "description": {
+          "tr": "Kronik bir rahatsızlık varsa derse başlamadan önce hekiminize danışın.",
+          "en": "If you have a chronic condition, consult your doctor before starting lessons.",
+          "ar": "إذا كانت لديك حالة مزمنة فاستشر طبيبك قبل بدء الحصص."
+        }
+      },
+      "data": [
+        {
+          "ikon": "child_care",
+          "soru": {
+            "tr": "Çocuğum kaç yaşında başlayabilir?",
+            "en": "At what age can my child start?",
+            "ar": "في أي عمر يمكن لطفلي أن يبدأ؟"
+          },
+          "cevap": {
+            "tr": "4 yaşından itibaren su alıştırma grubuna katılabilir; grup, ilk dersteki kısa değerlendirmeye göre belirlenir.",
+            "en": "From age 4 children can join the water-confidence group; the group is set after a short check in the first lesson.",
+            "ar": "يمكن للأطفال من عمر 4 سنوات الانضمام إلى مجموعة التأقلم مع الماء، وتُحدَّد المجموعة بعد تقييم قصير في الحصة الأولى."
+          }
+        },
+        {
+          "ikon": "support",
+          "soru": {
+            "tr": "Derslerde cankurtaran var mı?",
+            "en": "Is there a lifeguard during lessons?",
+            "ar": "هل يوجد منقذ أثناء الحصص؟"
+          },
+          "cevap": {
+            "tr": "Her seansta havuz başında sertifikalı cankurtaran bulunur; ilk derste kısa bir su alıştırma değerlendirmesi yapılır.",
+            "en": "A certified lifeguard is poolside at every session; the first lesson starts with a short water-confidence check.",
+            "ar": "يوجد منقذ معتمد على حافة المسبح في كل حصة، وتبدأ الحصة الأولى بتقييم قصير للتأقلم مع الماء."
+          }
+        },
+        {
+          "ikon": "backpack",
+          "soru": {
+            "tr": "Yanımızda ne getirmeliyiz?",
+            "en": "What should we bring?",
+            "ar": "ماذا نُحضر معنا؟"
+          },
+          "cevap": {
+            "tr": "Mayo, bone, gözlük, terlik ve havlu. Bone havuzda zorunludur.",
+            "en": "Swimsuit, cap, goggles, flip-flops and a towel. Caps are required in the pool.",
+            "ar": "ملابس السباحة والقبعة والنظارات والشبشب والمنشفة. القبعة إلزامية في المسبح."
+          }
+        },
+        {
+          "ikon": "event_busy",
+          "soru": {
+            "tr": "Derse gelemezsek ne olur?",
+            "en": "What if we miss a lesson?",
+            "ar": "ماذا لو فاتتنا حصة؟"
+          },
+          "cevap": {
+            "tr": "24 saat önce haber verirseniz aynı hafta içinde boş bir seansa telafi yazılır.",
+            "en": "If you tell us 24 hours ahead, a make-up is booked in a free session the same week.",
+            "ar": "إذا أبلغتنا قبل 24 ساعة نحجز حصة تعويضية في حصة شاغرة خلال الأسبوع نفسه."
+          }
+        },
+        {
+          "ikon": "visibility",
+          "soru": {
+            "tr": "Veliler dersi izleyebilir mi?",
+            "en": "Can parents watch the lesson?",
+            "ar": "هل يمكن للأهل مشاهدة الحصة؟"
+          },
+          "cevap": {
+            "tr": "Evet, havuza bakan cam izleme alanından; havuz kenarına yalnız eğitmen ve öğrenciler girer.",
+            "en": "Yes, from the glass viewing area; only coaches and swimmers go poolside.",
+            "ar": "نعم، من منطقة المشاهدة الزجاجية؛ ولا يدخل حافة المسبح إلا المدربون والمتعلمون."
+          }
+        },
+        {
+          "ikon": "medical_information",
+          "soru": {
+            "tr": "Sağlık raporu gerekli mi?",
+            "en": "Is a health report needed?",
+            "ar": "هل يلزم تقرير صحي؟"
+          },
+          "cevap": {
+            "tr": "Kronik bir rahatsızlık varsa derse başlamadan önce hekiminize danışın.",
+            "en": "If you have a chronic condition, consult your doctor before starting lessons.",
+            "ar": "إذا كانت لديك حالة مزمنة فاستشر طبيبك قبل بدء الحصص."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "soru": "dil sözlüğü (zorunlu; eski `question`)",
+          "cevap": "dil sözlüğü (eski `answer`)",
+          "kategori": "grup adı, dil sözlüğü (gruplayan yerleşimde)",
+          "ikon": "Material Symbols adı (destekleyen yerleşimde)",
+          "url": "«Devamı» bağlantısı (iç slug ya da tam URL)"
+        }
+      },
+      "id": "mi0p6o",
+      "path": "sss-kart-deste",
+      "local": "body",
+      "index": 16
+    },
+    {
+      "name": "İletişim İkon Dev Izgara — karoyu dolduran dev filigran ikonlar, ilk karo iki kat",
+      "description": "Başlığın altında dört sütunlu ızgara: her kanal bir karo, karonun köşesinden taşan dev filigran ikon (kapsayıcı genişliğine göre boyutlanır), altta etiket ve iri değer; karonun tamamı bağlantı (gerilmiş ::after). İlk kanal marka renginde 2×2 karo. Üzerine gelince ikon döner ve büyür. iletisim-mozaik karoları önem sırasıyla boyutlar ve haritalı karo kurar; bu modül İKON-ÖNCELİKLİ: container-type: inline-size + cqi ile karo genişliğinin %70'i kadar filigran ikon, gerilmiş bağlantı (::after inset 0) ve :has(:focus-visible) karo odağı — metin değil simge okunur. Kanallar desing'den (adres · telefon · WhatsApp · e-posta · saat) + data satırları; etiketler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Kanal yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "apps",
+      "category": "contact",
+      "subCategory": "giant-icon-grid",
+      "tags": [
+        "contact",
+        "icons",
+        "bento",
+        "container-query",
+        "bold",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "İletişim",
+          "en": "Contact",
+          "ar": "اتصل بنا"
+        },
+        "baslik": {
+          "tr": "Havuza nasıl ulaşılır?",
+          "en": "How to reach the pool",
+          "ar": "كيف تصل إلى المسبح؟"
+        },
+        "metin": {
+          "tr": "Resepsiyon açık saatlerde telefonu açar; kayıt ve deneme dersi için WhatsApp en hızlı yoldur. İçerik, fiyatlar ve doluluk kurgusaldır (demo).",
+          "en": "Reception answers the phone during opening hours; WhatsApp is the fastest way to book a trial lesson. Content, prices and occupancy are fictional (demo).",
+          "ar": "يرد الاستقبال على الهاتف خلال ساعات العمل، وواتساب أسرع طريقة لحجز حصة تجريبية. المحتوى والأسعار ونسب الإشغال افتراضية (عرض تجريبي)."
+        },
+        "adres": {
+          "tr": "Kumsal Caddesi No: 14, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "14 Kumsal Street, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "شارع قومصال رقم 14، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "telefon": "+90 342 020 05 15",
+        "eposta": "kayit@martiyuzme.example",
+        "whatsapp": "903420200515",
+        "saat": {
+          "tr": "Pzt–Cuma 07:00 – 21:00 · Cmt–Paz 09:00 – 18:00",
+          "en": "Mon–Fri 07:00 – 21:00 · Sat–Sun 09:00 – 18:00",
+          "ar": "الاثنين–الجمعة 07:00 – 21:00 · السبت–الأحد 09:00 – 18:00"
+        },
+        "haritaUrl": "",
+        "haritaGomme": "",
+        "waMesaj": {
+          "tr": "Merhaba Martı, bir sorum var.",
+          "en": "Hello Marti, I have a question.",
+          "ar": "مرحبًا مارتي، لدي سؤال."
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "gonderim": "mailto",
+        "address": {
+          "tr": "Kumsal Caddesi No: 14, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "14 Kumsal Street, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "شارع قومصال رقم 14، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "phone": "+90 342 020 05 15",
+        "email": "kayit@martiyuzme.example",
+        "hours": {
+          "tr": "Pzt–Cuma 07:00 – 21:00 · Cmt–Paz 09:00 – 18:00",
+          "en": "Mon–Fri 07:00 – 21:00 · Sat–Sun 09:00 – 18:00",
+          "ar": "الاثنين–الجمعة 07:00 – 21:00 · السبت–الأحد 09:00 – 18:00"
+        },
+        "social": [],
+        "title": {
+          "tr": "Havuza nasıl ulaşılır?",
+          "en": "How to reach the pool",
+          "ar": "كيف تصل إلى المسبح؟"
+        },
+        "description": {
+          "tr": "İçerik, fiyatlar ve doluluk kurgusaldır (demo).",
+          "en": "Content, prices and occupancy are fictional (demo).",
+          "ar": "المحتوى والأسعار ونسب الإشغال افتراضية (عرض تجريبي)."
+        },
+        "panelTitle": {
+          "tr": "Martı Yüzme Okulu",
+          "en": "Marti Swim School",
+          "ar": "مدرسة مارتي للسباحة"
+        },
+        "panelText": {
+          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "en": "Images are representative; this is a setup demo.",
+          "ar": "الصور تمثيلية وهذا عرض تجريبي."
+        },
+        "formTitle": {
+          "tr": "Bize yazın",
+          "en": "Write to us",
+          "ar": "راسلنا"
+        },
+        "subjects": [
+          {
+            "id": "a",
+            "name": {
+              "tr": "Deneme dersi",
+              "en": "Trial lesson",
+              "ar": "حصة تجريبية"
+            }
+          },
+          {
+            "id": "b",
+            "name": {
+              "tr": "Grup ve seviye",
+              "en": "Group and level",
+              "ar": "المجموعة والمستوى"
+            }
+          },
+          {
+            "id": "c",
+            "name": {
+              "tr": "Özel ders",
+              "en": "Private lesson",
+              "ar": "حصة خاصة"
+            }
+          },
+          {
+            "id": "d",
+            "name": {
+              "tr": "Diğer",
+              "en": "Other",
+              "ar": "أخرى"
+            }
+          }
+        ],
+        "kvkkText": {
+          "tr": "Kişisel verilerimin yalnız bu mesajın yanıtlanması için işlenmesine ilişkin aydınlatma metnini okudum.",
+          "en": "I have read the privacy notice on how my personal data is processed only to answer this message.",
+          "ar": "لقد قرأت إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية للرد على هذه الرسالة فقط."
+        },
+        "kvkkLinkText": {
+          "tr": "Aydınlatma metni",
+          "en": "Privacy notice",
+          "ar": "إشعار الخصوصية"
+        },
+        "kvkkHref": "kisiselveriler"
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (kanal türü ikondan da anlaşılır: mail · call · location_on · schedule)",
+          "deger": "dil sözlüğü (görünen değer, zorunlu; eski `text`)",
+          "url": "bağlantı (boşsa e-posta/telefon/haritadan türetilir)",
+          "baslik": "dil sözlüğü (kanal etiketi)"
+        }
+      },
+      "id": "w920dc",
+      "path": "iletisim-ikon-dev-izgara",
+      "local": "body",
+      "index": 17
+    },
+    {
+      "name": "Çağrı Seans Seç — kulvar şeritli seans seçimi",
+      "description": "Bir yanda üst etiket, başlık, metin ve kayıt eylemleri; öbür yanda havuz kulvarı biçimli seans şeritleri (data: baslik = gün · saat, aciklama = seviye/yaş). Her şerit bir radyo düğmesidir; seçilen seans özet satırına, birincil bağlantıya (?seans=) ve WhatsApp mesajına eklenir. Seans yoksa tek sütun. cagri-on-gorusme saatleri takvim yaprağında düğme çipleriyle seçtirir; bu modül yerel radyo girişli, numaralı kulvar şeritleri (halat çizgileriyle ayrılmış satırlar) kullanır — seçim CSS :has ile işaretlenir, JS yalnız bağlantıyı günceller. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık da düğme de yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "pool",
+      "category": "cta",
+      "subCategory": "session-lanes",
+      "tags": [
+        "cta",
+        "sessions",
+        "radio",
+        "schedule",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Hızlı kayıt",
+          "en": "Quick booking",
+          "ar": "تسجيل سريع"
+        },
+        "baslik": {
+          "tr": "Kulvarınızı seçin",
+          "en": "Choose your lane",
+          "ar": "اختر ممرك"
+        },
+        "metin": {
+          "tr": "Bir seans seçin; seçiminiz kayıt bağlantısına ve WhatsApp mesajına eklenir. Her seansta havuz başında sertifikalı cankurtaran bulunur; ilk derste kısa bir su alıştırma değerlendirmesi yapılır.",
+          "en": "Pick a session; your choice is added to the booking link and the WhatsApp message. A certified lifeguard is poolside at every session; the first lesson starts with a short water-confidence check.",
+          "ar": "اختر حصة؛ تُضاف اختيارك إلى رابط التسجيل ورسالة واتساب. يوجد منقذ معتمد على حافة المسبح في كل حصة، وتبدأ الحصة الأولى بتقييم قصير للتأقلم مع الماء."
+        },
+        "btn1Text": {
+          "tr": "Kayıt formu",
+          "en": "Booking form",
+          "ar": "نموذج التسجيل"
+        },
+        "btn1Url": "teklif-al",
+        "btn2Text": {
+          "tr": "Ücretler",
+          "en": "Fees",
+          "ar": "الرسوم"
+        },
+        "btn2Url": "hizmetler",
+        "img": "",
+        "alt": "",
+        "ikon": "pool",
+        "not": {
+          "tr": "İçerik, fiyatlar ve doluluk kurgusaldır (demo).",
+          "en": "Content, prices and occupancy are fictional (demo).",
+          "ar": "المحتوى والأسعار ونسب الإشغال افتراضية (عرض تجريبي)."
+        },
+        "number": "903420200515",
+        "numberText": "+90 342 020 05 15",
+        "waLabel": {
+          "tr": "WhatsApp’ta yaz",
+          "en": "Write on WhatsApp",
+          "ar": "اكتب عبر واتساب"
+        },
+        "waTitle": {
+          "tr": "Sorunuz mu var?",
+          "en": "Got a question?",
+          "ar": "هل لديك سؤال؟"
+        },
+        "waMessage": {
+          "tr": "Merhaba Martı, şu seans için kayıt yaptırmak istiyorum:",
+          "en": "Hello Marti, I would like to book this session:",
+          "ar": "مرحبًا مارتي، أودّ التسجيل في هذه الحصة:"
+        },
+        "hours": {
+          "tr": "Pzt–Cuma 07:00 – 21:00 · Cmt–Paz 09:00 – 18:00",
+          "en": "Mon–Fri 07:00 – 21:00 · Sat–Sun 09:00 – 18:00",
+          "ar": "الاثنين–الجمعة 07:00 – 21:00 · السبت–الأحد 09:00 – 18:00"
+        },
+        "hoursLabel": {
+          "tr": "Havuz saatleri",
+          "en": "Pool hours",
+          "ar": "ساعات المسبح"
+        },
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "yaziRenk": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "seansBaslik": {
+          "tr": "Seans seçin",
+          "en": "Choose a session",
+          "ar": "اختر حصة"
+        },
+        "seansOnek": {
+          "tr": "Seçilen seans:",
+          "en": "Selected session:",
+          "ar": "الحصة المختارة:"
+        },
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)",
+        "sag": "whatsapp",
+        "title": {
+          "tr": "Bu haftanın seansını seçin",
+          "en": "Pick this week’s session",
+          "ar": "اختر حصة هذا الأسبوع"
+        },
+        "btn1Label": {
+          "tr": "Kayıt formu",
+          "en": "Booking form",
+          "ar": "نموذج التسجيل"
+        },
+        "btn2Label": {
+          "tr": "Ücretler",
+          "en": "Fees",
+          "ar": "الرسوم"
+        },
+        "description": "",
+        "text": ""
+      },
+      "data": [
+        {
+          "ikon": "pool",
+          "baslik": {
+            "tr": "Cumartesi · 10:00",
+            "en": "Saturday · 10:00",
+            "ar": "السبت · 10:00"
+          },
+          "aciklama": {
+            "tr": "Su alıştırma · 4–6 yaş",
+            "en": "Water confidence · ages 4–6",
+            "ar": "التأقلم مع الماء · 4–6 سنوات"
+          }
+        },
+        {
+          "ikon": "pool",
+          "baslik": {
+            "tr": "Pazartesi · 17:00",
+            "en": "Monday · 17:00",
+            "ar": "الاثنين · 17:00"
+          },
+          "aciklama": {
+            "tr": "Çocuk başlangıç · 7–10 yaş",
+            "en": "Kids beginners · ages 7–10",
+            "ar": "مبتدئو الأطفال · 7–10 سنوات"
+          }
+        },
+        {
+          "ikon": "pool",
+          "baslik": {
+            "tr": "Salı · 18:00",
+            "en": "Tuesday · 18:00",
+            "ar": "الثلاثاء · 18:00"
+          },
+          "aciklama": {
+            "tr": "Çocuk gelişim · 11–14 yaş",
+            "en": "Kids improvers · ages 11–14",
+            "ar": "تطوير الأطفال · 11–14 سنة"
+          }
+        },
+        {
+          "ikon": "pool",
+          "baslik": {
+            "tr": "Pazartesi · 20:00",
+            "en": "Monday · 20:00",
+            "ar": "الاثنين · 20:00"
+          },
+          "aciklama": {
+            "tr": "Yetişkin başlangıç",
+            "en": "Adult beginners",
+            "ar": "مبتدئو الكبار"
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (madde)",
+          "baslik": "dil sözlüğü (madde yazısı, zorunlu)",
+          "aciklama": "dil sözlüğü (madde alt yazısı)"
+        }
+      },
+      "id": "j3fo3d",
+      "path": "cagri-seans-sec",
+      "local": "body",
+      "index": 18
+    },
+    {
+      "name": "Alt Kulvar — şamandıra halatlarıyla ayrılmış havuz kulvarları",
+      "description": "Footer bir yüzme havuzu: kalın kenar taşlı, su ışıltısı yavaşça kayan bir alan; her bilgi grubu ayrı bir kulvar (marka: logo, tanıtım, düğme, sosyal · sayfalar · bağlantılar · iletişim · saatler) — başında numaralı çıkış bloğu, kulvarlar arasında iki renkli şamandıra halatı; kulvarın üzerine gelince yüzücü nokta kulvar boyunca karşıya geçer. Altta telif, yasal, dil, başa dön. Bilgi sütunlarda değil, tam genişlikte yatay şeritlerde akar (liste öğeleri satır içinde sarar); numaralar filtrelenmiş gruplardan verilir — boş grup kulvar açmaz, numara atlamaz; şamandıra halatı yalnız iki radial-gradient. Sayfalar site sayfalarından, iletişim desing → site ayarı, sosyal wmSocialBar, dil seçici {{langbar}}. Metinler dil sözlüğü / lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "version": "1.0.0",
+      "icon": "pool",
+      "category": "footer",
+      "subCategory": "pool-lanes",
+      "tags": [
+        "footer",
+        "pool",
+        "lanes",
+        "rows",
+        "water",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(48px, 6vw, 80px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "hakkinda": {
+          "tr": "4 yaştan yetişkine küçük gruplarla yüzme dersleri veren kurgusal demo yüzme okulu. Her seansta havuz başında sertifikalı cankurtaran bulunur; ilk derste kısa bir su alıştırma değerlendirmesi yapılır.",
+          "en": "A fictional demo swim school teaching small groups from age 4 to adults. A certified lifeguard is poolside at every session; the first lesson starts with a short water-confidence check.",
+          "ar": "مدرسة سباحة تجريبية افتراضية تدرّس مجموعات صغيرة من عمر 4 سنوات حتى الكبار. يوجد منقذ معتمد على حافة المسبح في كل حصة، وتبدأ الحصة الأولى بتقييم قصير للتأقلم مع الماء."
+        },
+        "tel": "+90 342 020 05 15",
+        "eposta": "kayit@martiyuzme.example",
+        "adres": {
+          "tr": "Kumsal Caddesi No: 14, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "14 Kumsal Street, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "شارع قومصال رقم 14، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "cta_ad": {
+          "tr": "Seans seç",
+          "en": "Pick a session",
+          "ar": "اختر حصة"
+        },
+        "cta_url": "teklif-al",
+        "rightsText": "",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "logoH": "48px",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)",
+        "showlang": true,
+        "maxpages": 8,
+        "nlShow": true,
+        "nlGonderim": "mailto",
+        "about": {
+          "tr": "4 yaştan yetişkine küçük gruplarla yüzme dersleri veren kurgusal demo yüzme okulu.",
+          "en": "A fictional demo swim school teaching small groups from age 4 to adults.",
+          "ar": "مدرسة سباحة تجريبية افتراضية تدرّس مجموعات صغيرة من عمر 4 سنوات حتى الكبار."
+        },
+        "address": {
+          "tr": "Kumsal Caddesi No: 14, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "14 Kumsal Street, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "شارع قومصال رقم 14، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "phone": "+90 342 020 05 15",
+        "email": "kayit@martiyuzme.example",
+        "social": [],
+        "legal": [
+          {
+            "name": {
+              "tr": "KVKK",
+              "en": "Privacy (KVKK)",
+              "ar": "حماية البيانات"
+            },
+            "href": "kisiselveriler"
+          },
+          {
+            "name": {
+              "tr": "Gizlilik",
+              "en": "Privacy policy",
+              "ar": "سياسة الخصوصية"
+            },
+            "href": "gizlilikpolitikasi"
+          },
+          {
+            "name": {
+              "tr": "Yasal uyarı",
+              "en": "Legal notice",
+              "ar": "إشعار قانوني"
+            },
+            "href": "yasaluyari"
+          }
+        ],
+        "nlTitle": {
+          "tr": "Haberdar olun",
+          "en": "Stay informed",
+          "ar": "ابقَ على اطلاع"
+        },
+        "nlText": {
+          "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
+        "nlKvkk": {
+          "tr": "E-postanız yalnızca duyuru göndermek için kullanılır; dilediğiniz an listeden çıkabilirsiniz.",
+          "en": "Your e-mail is used only to send announcements; you can leave the list at any time.",
+          "ar": "يُستخدم بريدك الإلكتروني لإرسال الإعلانات فقط، ويمكنك إلغاء الاشتراك في أي وقت."
+        },
+        "services": [
+          {
+            "name": {
+              "tr": "Ücretler",
+              "en": "Fees",
+              "ar": "الرسوم"
+            },
+            "href": "hizmetler"
+          },
+          {
+            "name": {
+              "tr": "Havuz ve ekip",
+              "en": "Pool and team",
+              "ar": "المسبح والفريق"
+            },
+            "href": "hakkimizda"
+          },
+          {
+            "name": {
+              "tr": "Kayıt",
+              "en": "Booking",
+              "ar": "التسجيل"
+            },
+            "href": "teklif-al"
+          }
+        ],
+        "hours": [
+          {
+            "days": {
+              "tr": "Pzt–Cuma",
+              "en": "Mon–Fri",
+              "ar": "الاثنين–الجمعة"
+            },
+            "time": "07:00 – 21:00"
+          },
+          {
+            "days": {
+              "tr": "Cmt–Paz",
+              "en": "Sat–Sun",
+              "ar": "السبت–الأحد"
+            },
+            "time": "09:00 – 18:00"
+          }
+        ],
+        "title_services": {
+          "tr": "Hızlı bağlantılar",
+          "en": "Quick links",
+          "ar": "روابط سريعة"
+        },
+        "title_hours": {
+          "tr": "Havuz saatleri",
+          "en": "Pool hours",
+          "ar": "ساعات المسبح"
+        }
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "hakkinda": "kısa tanıtım (dil sözlüğü; yoksa setting.description)",
+          "tel": "telefon (yoksa setting.phone)",
+          "eposta": "e-posta (yoksa setting.email)",
+          "adres": "adres (dil sözlüğü; yoksa setting.address)",
+          "services": "bağlantı listesi [{ name, href }] (footer-10)",
+          "hours": "çalışma saatleri [{ days, time }]",
+          "legal": "yasal bağlantılar [{ text, href }]",
+          "social": "sosyal hesaplar [{ ad, url }] (yoksa site ayarı)",
+          "rightsText": "telif satırı (yoksa @all-rights@)",
+          "nlTitle": "bülten başlığı (bülten formu yalnız başlık/metin + alıcı e-posta varken)"
+        }
+      },
+      "id": "djl0r0",
+      "path": "alt-kulvar",
+      "local": "footer",
+      "index": 19
+    },
+    {
+      "name": "Randevu Ders Programı — haftalık seans tablosu ve kontenjan çubukları",
+      "description": "Satırlar ders/hizmet, sütunlar açık hafta günleri olan gerçek tablo: her hücrede seans saati ve kontenjan doluluk çubuğu («5 yer»), dolu seans çizili ve seçilemez. Seans seçilince o gün adının ilk açık tarihi tarih alanına, saat gizli alana yazılır; seçim okuması altta. Altta tarih, uzman, ad, telefon, e-posta, not, KVKK ve gönder. Seans listesi (data[].seanslar) yoksa çalışma saatlerinden dama düzeninde seans üretilir. Mobilde tablo yatay kayar, ders sütunu yapışık kalır. randevu-haftalik-cizelge yalnız açık/kapalı gün şeridi, randevu-saat-izgara gün dilimi sütunları gösterir; bu modül hizmet × hafta günü matrisinde tekrarlanan seansları kontenjan doluluğuyla birlikte tablo olarak verir ve hücre seçimini bir sonraki gerçek tarihe çevirir (ders parçası) — sınıf/kurs işletmesine özgü iskelet. Sunucusuz gönderim (formAction JSON POST › WhatsApp › .ics › mailto), kapalı gün denetimi, KVKK onayı. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Gönderim yolu yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "table_view",
+      "category": "randevu",
+      "subCategory": "class-timetable",
+      "tags": [
+        "randevu",
+        "timetable",
+        "classes",
+        "capacity",
+        "schedule",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1240px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Seans tablosu",
+          "en": "Session table",
+          "ar": "جدول الحصص"
+        },
+        "baslik": {
+          "tr": "Ders ve gün seçin",
+          "en": "Choose a class and a day",
+          "ar": "اختر الحصة واليوم"
+        },
+        "metin": {
+          "tr": "Hücredeki çubuk o seansın doluluğunu gösterir; dolu seans seçilemez. Talep WhatsApp’ta hazır açılır, eğitmen arayarak onaylar. İçerik, fiyatlar ve doluluk kurgusaldır (demo). Bu form demodur; veri saklanmaz.",
+          "en": "The bar in each cell shows how full that session is; full sessions cannot be chosen. Your request opens ready in WhatsApp and a coach calls to confirm. Content, prices and occupancy are fictional (demo). This form is a demo; no data is stored.",
+          "ar": "يُظهر الشريط في كل خانة نسبة امتلاء الحصة، ولا يمكن اختيار الحصة الممتلئة. يُفتح طلبك جاهزًا في واتساب ويتصل المدرب للتأكيد. المحتوى والأسعار ونسب الإشغال افتراضية (عرض تجريبي). هذا النموذج تجريبي؛ لا تُحفظ أي بيانات."
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "kalanAd": {
+          "tr": "{n} yer",
+          "en": "{n} left",
+          "ar": "{n} مقاعد"
+        },
+        "doluAd": {
+          "tr": "Dolu",
+          "en": "Full",
+          "ar": "ممتلئة"
+        },
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "phone": "+90 342 020 05 15",
+        "whatsapp": "903420200515",
+        "email": "kayit@martiyuzme.example",
+        "submit": "whatsapp",
+        "location": {
+          "tr": "Kumsal Caddesi No: 14, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "14 Kumsal Street, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "شارع قومصال رقم 14، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "leadDays": 1,
+        "maxDays": 28,
+        "hours": {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "start": "07:00",
+          "end": "21:00",
+          "slot": 60
+        },
+        "closed": [
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "staff": [
+          {
+            "id": "s1",
+            "name": "Selin Aras",
+            "role": {
+              "tr": "Baş eğitmen",
+              "en": "Head coach",
+              "ar": "المدربة الرئيسية"
+            }
+          },
+          {
+            "id": "s2",
+            "name": "Kaan Demir",
+            "role": {
+              "tr": "Çocuk eğitmeni",
+              "en": "Kids’ coach",
+              "ar": "مدرب الأطفال"
+            }
+          },
+          {
+            "id": "s3",
+            "name": "Derya Kaya",
+            "role": {
+              "tr": "Yetişkin eğitmeni",
+              "en": "Adult coach",
+              "ar": "مدربة الكبار"
+            }
+          }
+        ],
+        "hizmetAd": {
+          "tr": "Ders",
+          "en": "Class",
+          "ar": "الحصة"
+        },
+        "uzmanAd": {
+          "tr": "Eğitmen",
+          "en": "Coach",
+          "ar": "المدرب"
+        },
+        "farkAd": {
+          "tr": "Fark etmez",
+          "en": "Any coach",
+          "ar": "أي مدرب"
+        },
+        "kvkk": {
+          "text": {
+            "tr": "Kişisel verilerimin yalnız bu kayıt talebinin yanıtlanması için işlenmesine ilişkin aydınlatma metnini okudum.",
+            "en": "I have read the privacy notice on how my personal data is processed only to answer this booking request.",
+            "ar": "لقد قرأت إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية للرد على طلب التسجيل هذا فقط."
+          },
+          "href": "kisiselveriler"
+        },
+        "kvkkLink": {
+          "tr": "Aydınlatma metni",
+          "en": "Privacy notice",
+          "ar": "إشعار الخصوصية"
+        },
+        "successText": {
+          "tr": "Talebiniz hazırlandı. Kayıt, eğitmenin onay aramasından sonra kesinleşir. (Demo)",
+          "en": "Your request is ready. The booking is confirmed after the coach calls you. (Demo)",
+          "ar": "طلبك جاهز. يصبح التسجيل مؤكدًا بعد اتصال المدرب. (تجريبي)"
+        },
+        "konu": {
+          "tr": "Seans kayıt talebi",
+          "en": "Session booking request",
+          "ar": "طلب تسجيل في حصة"
+        }
+      },
+      "data": [
+        {
+          "ad": {
+            "tr": "Su alıştırma",
+            "en": "Water confidence",
+            "ar": "التأقلم مع الماء"
+          },
+          "metin": {
+            "tr": "4–6 yaş · 40 dk",
+            "en": "Ages 4–6 · 40 min",
+            "ar": "4–6 سنوات · 40 دقيقة"
+          },
+          "sure": 40,
+          "ikon": "child_care",
+          "seanslar": [
+            {
+              "gun": 2,
+              "saat": "16:00",
+              "kontenjan": 6,
+              "dolu": 4
+            },
+            {
+              "gun": 4,
+              "saat": "16:00",
+              "kontenjan": 6,
+              "dolu": 6
+            },
+            {
+              "gun": 6,
+              "saat": "10:00",
+              "kontenjan": 6,
+              "dolu": 2
+            }
+          ]
+        },
+        {
+          "ad": {
+            "tr": "Çocuk başlangıç",
+            "en": "Kids beginners",
+            "ar": "مبتدئو الأطفال"
+          },
+          "metin": {
+            "tr": "7–10 yaş · 45 dk",
+            "en": "Ages 7–10 · 45 min",
+            "ar": "7–10 سنوات · 45 دقيقة"
+          },
+          "sure": 45,
+          "ikon": "pool",
+          "seanslar": [
+            {
+              "gun": 1,
+              "saat": "17:00",
+              "kontenjan": 8,
+              "dolu": 5
+            },
+            {
+              "gun": 3,
+              "saat": "17:00",
+              "kontenjan": 8,
+              "dolu": 8
+            },
+            {
+              "gun": 5,
+              "saat": "17:00",
+              "kontenjan": 8,
+              "dolu": 3
+            },
+            {
+              "gun": 6,
+              "saat": "11:00",
+              "kontenjan": 8,
+              "dolu": 6
+            }
+          ]
+        },
+        {
+          "ad": {
+            "tr": "Çocuk gelişim",
+            "en": "Kids improvers",
+            "ar": "تطوير الأطفال"
+          },
+          "metin": {
+            "tr": "11–14 yaş · 50 dk",
+            "en": "Ages 11–14 · 50 min",
+            "ar": "11–14 سنة · 50 دقيقة"
+          },
+          "sure": 50,
+          "ikon": "sports_score",
+          "seanslar": [
+            {
+              "gun": 2,
+              "saat": "18:00",
+              "kontenjan": 8,
+              "dolu": 7
+            },
+            {
+              "gun": 4,
+              "saat": "18:00",
+              "kontenjan": 8,
+              "dolu": 4
+            },
+            {
+              "gun": 7,
+              "saat": "10:00",
+              "kontenjan": 8,
+              "dolu": 7
+            }
+          ]
+        },
+        {
+          "ad": {
+            "tr": "Yetişkin başlangıç",
+            "en": "Adult beginners",
+            "ar": "مبتدئو الكبار"
+          },
+          "metin": {
+            "tr": "18+ · 50 dk",
+            "en": "18+ · 50 min",
+            "ar": "18+ · 50 دقيقة"
+          },
+          "sure": 50,
+          "ikon": "self_improvement",
+          "seanslar": [
+            {
+              "gun": 1,
+              "saat": "20:00",
+              "kontenjan": 8,
+              "dolu": 2
+            },
+            {
+              "gun": 3,
+              "saat": "20:00",
+              "kontenjan": 8,
+              "dolu": 5
+            },
+            {
+              "gun": 5,
+              "saat": "20:00",
+              "kontenjan": 8,
+              "dolu": 8
+            }
+          ]
+        },
+        {
+          "ad": {
+            "tr": "Yetişkin teknik",
+            "en": "Adult technique",
+            "ar": "تقنيات الكبار"
+          },
+          "metin": {
+            "tr": "18+ · 50 dk",
+            "en": "18+ · 50 min",
+            "ar": "18+ · 50 دقيقة"
+          },
+          "sure": 50,
+          "ikon": "timer",
+          "seanslar": [
+            {
+              "gun": 2,
+              "saat": "07:00",
+              "kontenjan": 8,
+              "dolu": 3
+            },
+            {
+              "gun": 4,
+              "saat": "07:00",
+              "kontenjan": 8,
+              "dolu": 6
+            },
+            {
+              "gun": 6,
+              "saat": "09:00",
+              "kontenjan": 8,
+              "dolu": 1
+            }
+          ]
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ad": "hizmet adı (dil sözlüğü, zorunlu) — eski `services[].name`",
+          "sure": "dakika — eski `duration`",
+          "fiyat": "sayı (sayfa diliyle biçimlenir) — eski `price`",
+          "ikon": "Material Symbols adı",
+          "metin": "kısa açıklama (dil sözlüğü)",
+          "img": "görsel (destekleyen yerleşimde)"
+        }
+      },
+      "id": "ug801f",
+      "path": "randevu-ders-programi",
+      "local": "body",
+      "index": 20
+    },
+    {
+      "name": "Fiyat Sekmeli Seçici — paket çipleri ve tek ayrıntı paneli",
+      "description": "Üstte paket adları (ve fiyatları) sekme çipleri; altta seçilen paketin geniş paneli: solda ad, not, dev fiyat ve düğme, sağda tüm özellikler iki sütun. Klavye ile gezilir; öne çıkan paket ilk açık gelir. Paketler yan yana değil, tek tek incelenir (sekme etkileşimi) — çok maddeli, uzun özellik listeli paketler için; JS yoksa paneller alt alta. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "tab",
+      "category": "pricing",
+      "subCategory": "tabs",
+      "tags": [
+        "pricing",
+        "tabs",
+        "selector",
+        "interactive",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Ücretler",
+          "en": "Fees",
+          "ar": "الرسوم"
+        },
+        "baslik": {
+          "tr": "Aylık paketler",
+          "en": "Monthly packages",
+          "ar": "الباقات الشهرية"
+        },
+        "metin": {
+          "tr": "Paketler 4 haftalıktır; kaçırılan ders 24 saat önce haber verilirse telafi edilir. Fiyatlar kurgusaldır.",
+          "en": "Packages run for 4 weeks; a missed lesson is made up if you tell us 24 hours ahead. Prices are fictional.",
+          "ar": "الباقات لمدة 4 أسابيع، وتُعوَّض الحصة الفائتة إذا أبلغتنا قبل 24 ساعة. الأسعار افتراضية."
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ad": {
+            "tr": "Su alıştırma",
+            "en": "Water confidence",
+            "ar": "التأقلم مع الماء"
+          },
+          "fiyat": "₺2.200",
+          "donem": {
+            "tr": "/ 4 hafta",
+            "en": "/ 4 weeks",
+            "ar": "/ 4 أسابيع"
+          },
+          "not": {
+            "tr": "4–6 yaş, haftada 1 ders, 6 kişilik grup.",
+            "en": "Ages 4–6, one lesson a week, groups of six.",
+            "ar": "4–6 سنوات، حصة أسبوعيًا، مجموعة من ستة."
+          },
+          "ozellikler": [
+            {
+              "tr": "Velinin izleme alanı",
+              "en": "Parent viewing area",
+              "ar": "منطقة مشاهدة للأهل"
+            },
+            {
+              "tr": "Sıcak çocuk havuzu (31 °C)",
+              "en": "Warm kids’ pool (31 °C)",
+              "ar": "مسبح أطفال دافئ (31 °م)"
+            },
+            {
+              "tr": "Oyunla su alıştırma",
+              "en": "Water confidence through play",
+              "ar": "التأقلم مع الماء باللعب"
+            },
+            {
+              "tr": "Ayda bir gelişim notu",
+              "en": "A progress note each month",
+              "ar": "ملاحظة تقدّم كل شهر"
+            }
+          ],
+          "cta": {
+            "tr": "Seans seç",
+            "en": "Pick a session",
+            "ar": "اختر حصة"
+          },
+          "url": "teklif-al"
+        },
+        {
+          "ad": {
+            "tr": "Çocuk başlangıç",
+            "en": "Kids beginners",
+            "ar": "مبتدئو الأطفال"
+          },
+          "fiyat": "₺2.600",
+          "donem": {
+            "tr": "/ 4 hafta",
+            "en": "/ 4 weeks",
+            "ar": "/ 4 أسابيع"
+          },
+          "not": {
+            "tr": "7–10 yaş, haftada 2 ders, 8 kişilik grup.",
+            "en": "Ages 7–10, two lessons a week, groups of eight.",
+            "ar": "7–10 سنوات، حصتان أسبوعيًا، مجموعة من ثمانية."
+          },
+          "ozellikler": [
+            {
+              "tr": "Serbest ve sırtüstü temel",
+              "en": "Freestyle and backstroke basics",
+              "ar": "أساسيات السباحة الحرة والظهر"
+            },
+            {
+              "tr": "Nefes ve batma çalışması",
+              "en": "Breathing and floating drills",
+              "ar": "تمارين التنفس والطفو"
+            },
+            {
+              "tr": "Telafi dersi",
+              "en": "Make-up lessons",
+              "ar": "حصص تعويضية"
+            },
+            {
+              "tr": "Ayda bir gelişim notu",
+              "en": "A progress note each month",
+              "ar": "ملاحظة تقدّم كل شهر"
+            }
+          ],
+          "cta": {
+            "tr": "Seans seç",
+            "en": "Pick a session",
+            "ar": "اختر حصة"
+          },
+          "url": "teklif-al",
+          "vurgu": true,
+          "rozet": {
+            "tr": "En çok seçilen",
+            "en": "Most chosen",
+            "ar": "الأكثر اختيارًا"
+          }
+        },
+        {
+          "ad": {
+            "tr": "Çocuk gelişim",
+            "en": "Kids improvers",
+            "ar": "تطوير الأطفال"
+          },
+          "fiyat": "₺2.800",
+          "donem": {
+            "tr": "/ 4 hafta",
+            "en": "/ 4 weeks",
+            "ar": "/ 4 أسابيع"
+          },
+          "not": {
+            "tr": "11–14 yaş, haftada 2 ders, dört stil.",
+            "en": "Ages 11–14, two lessons a week, four strokes.",
+            "ar": "11–14 سنة، حصتان أسبوعيًا، أربعة أساليب."
+          },
+          "ozellikler": [
+            {
+              "tr": "Kurbağalama ve kelebek",
+              "en": "Breaststroke and butterfly",
+              "ar": "الصدر والفراشة"
+            },
+            {
+              "tr": "Dönüş ve çıkış",
+              "en": "Turns and starts",
+              "ar": "الدوران والانطلاق"
+            },
+            {
+              "tr": "Ayda bir süre ölçümü",
+              "en": "A timed swim each month",
+              "ar": "قياس الزمن كل شهر"
+            },
+            {
+              "tr": "Telafi dersi",
+              "en": "Make-up lessons",
+              "ar": "حصص تعويضية"
+            }
+          ],
+          "cta": {
+            "tr": "Seans seç",
+            "en": "Pick a session",
+            "ar": "اختر حصة"
+          },
+          "url": "teklif-al"
+        },
+        {
+          "ad": {
+            "tr": "Yetişkin",
+            "en": "Adults",
+            "ar": "الكبار"
+          },
+          "fiyat": "₺2.900",
+          "donem": {
+            "tr": "/ 4 hafta",
+            "en": "/ 4 weeks",
+            "ar": "/ 4 أسابيع"
+          },
+          "not": {
+            "tr": "Başlangıç ya da teknik grubu, haftada 2 ders.",
+            "en": "Beginner or technique group, two lessons a week.",
+            "ar": "مجموعة المبتدئين أو التقنيات، حصتان أسبوعيًا."
+          },
+          "ozellikler": [
+            {
+              "tr": "Sabah 07:00 ve akşam 20:00 seansları",
+              "en": "Morning 07:00 and evening 20:00 sessions",
+              "ar": "حصص صباحية 07:00 ومسائية 20:00"
+            },
+            {
+              "tr": "Kulvar başına en çok 4 kişi",
+              "en": "Four swimmers per lane at most",
+              "ar": "أربعة سبّاحين كحد أقصى في كل ممر"
+            },
+            {
+              "tr": "Su korkusu için yavaş tempo",
+              "en": "A gentle pace for nervous swimmers",
+              "ar": "إيقاع هادئ لمن يخاف الماء"
+            },
+            {
+              "tr": "Telafi dersi",
+              "en": "Make-up lessons",
+              "ar": "حصص تعويضية"
+            }
+          ],
+          "cta": {
+            "tr": "Seans seç",
+            "en": "Pick a session",
+            "ar": "اختر حصة"
+          },
+          "url": "teklif-al"
+        },
+        {
+          "ad": {
+            "tr": "Özel ders",
+            "en": "Private lesson",
+            "ar": "حصة خاصة"
+          },
+          "fiyat": "₺850",
+          "donem": {
+            "tr": "/ ders",
+            "en": "/ lesson",
+            "ar": "/ حصة"
+          },
+          "not": {
+            "tr": "Bire bir, 45 dakika, saat eğitmenle belirlenir.",
+            "en": "One to one, 45 minutes, time agreed with the coach.",
+            "ar": "فردية، 45 دقيقة، ويُحدَّد الوقت مع المدرب."
+          },
+          "ozellikler": [
+            {
+              "tr": "Her yaş ve seviye",
+              "en": "Any age and level",
+              "ar": "كل الأعمار والمستويات"
+            },
+            {
+              "tr": "Ayrı kulvar",
+              "en": "A lane of your own",
+              "ar": "ممر خاص"
+            },
+            {
+              "tr": "Video ile teknik notu",
+              "en": "Technique notes with video",
+              "ar": "ملاحظات تقنية بالفيديو"
+            }
+          ],
+          "cta": {
+            "tr": "WhatsApp’ta sor",
+            "en": "Ask on WhatsApp",
+            "ar": "اسأل عبر واتساب"
+          },
+          "url": "iletisim"
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "ad": "paket adı (dil sözlüğü; pricing-1 `plan`)",
+          "fiyat": "fiyat metni (₺4.900 · «Teklif» …)",
+          "donem": "dönem («/ ay», «/ proje»)",
+          "not": "kısa açıklama (pricing-1 `note`)",
+          "ozellikler": "maddeler: dizi, sözlük ya da «a|b|c»",
+          "cta": "düğme yazısı (pricing-1 `ctaText`)",
+          "url": "düğme bağlantısı (pricing-1 `ctaUrl`)",
+          "vurgu": "öne çıkan paket (pricing-1 `featured`)",
+          "rozet": "öne çıkan paketin rozeti (pricing-1 `flag`)"
+        }
+      },
+      "id": "cyq0ag",
+      "path": "fiyat-sekmeli-secici",
+      "local": "body",
+      "index": 21
+    }
+  ]
+}
