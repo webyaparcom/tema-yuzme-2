@@ -1,0 +1,54 @@
+{
+  "order": false,
+  "user": false,
+  "description": {
+    "tr": "Martı Yüzme Okulu: 4 yaştan yetişkine küçük gruplarla yüzme dersleri, haftalık seans tablosu ve çevrim içi kayıt talebi. Her seansta cankurtaran gözetimi. Demo site; içerik kurgusaldır.",
+    "en": "Marti Swim School: small-group swimming lessons from age 4 to adults, a weekly session table and online booking requests. A lifeguard at every session. Demo site; content is fictional.",
+    "ar": "مدرسة مارتي للسباحة: دروس سباحة في مجموعات صغيرة من عمر 4 سنوات حتى الكبار، وجدول حصص أسبوعي وطلب تسجيل عبر الإنترنت. منقذ في كل حصة. موقع تجريبي؛ المحتوى افتراضي."
+  },
+  "keyword": {
+    "tr": "yüzme okulu, yüzme kursu, çocuk yüzme dersi, yetişkin yüzme, seans",
+    "en": "swim school, swimming course, kids swimming lessons, adult swimming, sessions",
+    "ar": "مدرسة سباحة، دورة سباحة، دروس سباحة للأطفال، سباحة الكبار، حصص"
+  },
+  "category": "Kurumsal",
+  "name": "Martı Yüzme Okulu",
+  "domain": "yuzme-2.webyapar.com",
+  "langs": {
+    "tr": true,
+    "en": true,
+    "ar": true,
+    "de": false,
+    "ru": false,
+    "es": false,
+    "fr": false,
+    "it": false,
+    "ja": false,
+    "zh": false,
+    "ko": false,
+    "pt": false
+  },
+  "logo": "logo.png",
+  "multi": false,
+  "publishMode": "static",
+  "font": {
+    "body": "nunito-sans",
+    "heading": "rubik",
+    "ar": {
+      "body": "ibm-plex-sans-arabic",
+      "heading": "noto-kufi-arabic"
+    }
+  },
+  "colorScheme": "auto",
+  "theme_color": "#2E6CD4",
+  "seo": {
+    "noindex": true
+  },
+  "cssTokens": {
+    "--mx-radius-sm": "10px",
+    "--mx-radius-md": "16px",
+    "--mx-radius-lg": "22px",
+    "--mx-radius-xl": "30px"
+  },
+  "icon": "icon.png"
+}
