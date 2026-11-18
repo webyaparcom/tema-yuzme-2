@@ -2,7 +2,9 @@
   "name": {
     "tr": "Havuz",
     "en": "Pool",
-    "ar": "المسبح"
+    "ar": "المسبح",
+    "de": "Pool",
+    "ru": "Бассейн"
   },
   "status": "play",
   "category": "",
@@ -24,7 +26,9 @@
   "description": {
     "tr": "Su ölçümleri, eğitmen ve cankurtaran vardiyaları.",
     "en": "Water readings, coach and lifeguard shifts.",
-    "ar": "قياسات الماء ومناوبات المدربين والمنقذين."
+    "ar": "قياسات الماء ومناوبات المدربين والمنقذين.",
+    "de": "Wasserwerte, Schichtpläne für Trainer und Rettungsschwimmer.",
+    "ru": "Показатели воды, графики работы тренеров и спасателей."
   },
   "spot": {
     "tr": "",
@@ -35,12 +39,16 @@
   "title": {
     "tr": "Havuz",
     "en": "Pool",
-    "ar": "المسبح"
+    "ar": "المسبح",
+    "de": "Pool",
+    "ru": "Бассейн"
   },
   "keyword": {
     "tr": "havuz, cankurtaran",
     "en": "pool, lifeguard",
-    "ar": "مسبح، منقذ"
+    "ar": "مسبح، منقذ",
+    "de": "Pool, Rettungsschwimmer",
+    "ru": "бассейн, спасатель"
   },
   "text": {},
   "update": "2026-11-16T18:04:24.619Z",

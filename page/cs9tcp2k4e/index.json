@@ -3,17 +3,23 @@
   "name": {
     "tr": "Ücretler",
     "en": "Fees",
-    "ar": "الرسوم"
+    "ar": "الرسوم",
+    "de": "Preise",
+    "ru": "Цены"
   },
   "description": {
     "tr": "Yaşa ve seviyeye göre aylık paketler (kurgusal fiyatlar).",
     "en": "Monthly packages by age and level (fictional prices).",
-    "ar": "باقات شهرية حسب العمر والمستوى (أسعار افتراضية)."
+    "ar": "باقات شهرية حسب العمر والمستوى (أسعار افتراضية).",
+    "de": "Monatspakete nach Alter und Niveau (fiktive Preise).",
+    "ru": "Пакеты на месяц по возрасту и уровню (фиктивные цены)."
   },
   "keyword": {
     "tr": "Dersler",
     "en": "Lessons",
-    "ar": "الحصص"
+    "ar": "الحصص",
+    "de": "Kurse",
+    "ru": "Занятия"
   },
   "path": "hizmetler",
   "icon": "payments",
@@ -33,7 +39,9 @@
   "title": {
     "tr": "Ücretler",
     "en": "Fees",
-    "ar": "الرسوم"
+    "ar": "الرسوم",
+    "de": "Preise",
+    "ru": "Цены"
   },
   "date": "2026-11-16T18:01:16.157Z",
   "update": "2026-11-16T18:04:24.612Z"

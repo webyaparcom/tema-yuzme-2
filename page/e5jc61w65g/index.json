@@ -3,17 +3,23 @@
   "name": {
     "tr": "Kayıt",
     "en": "Booking",
-    "ar": "التسجيل"
+    "ar": "التسجيل",
+    "de": "Anmeldung",
+    "ru": "Запись"
   },
   "description": {
     "tr": "Ders × gün seans tablosundan kayıt talebi (demo).",
     "en": "Booking request from the class × day session table (demo).",
-    "ar": "طلب تسجيل من جدول الحصص حسب الحصة واليوم (تجريبي)."
+    "ar": "طلب تسجيل من جدول الحصص حسب الحصة واليوم (تجريبي).",
+    "de": "Anmeldeanfrage über die Kurs-×-Tag-Stundentabelle (Demo).",
+    "ru": "Заявка на запись из таблицы занятий «курс × день» (демо)."
   },
   "keyword": {
     "tr": "kayıt, seans",
     "en": "booking, session",
-    "ar": "تسجيل، حصة"
+    "ar": "تسجيل، حصة",
+    "de": "Anmeldung, Stunde",
+    "ru": "запись, занятие"
   },
   "path": "teklif-al",
   "icon": "event_available",
@@ -32,7 +38,9 @@
   "title": {
     "tr": "Kayıt",
     "en": "Booking",
-    "ar": "التسجيل"
+    "ar": "التسجيل",
+    "de": "Anmeldung",
+    "ru": "Запись"
   },
   "date": "2026-11-16T18:01:16.166Z",
   "update": "2026-11-16T18:04:24.624Z"
