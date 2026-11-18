@@ -2,7 +2,9 @@
   "name": {
     "tr": "İletişim",
     "en": "Contact",
-    "ar": "اتصل بنا"
+    "ar": "اتصل بنا",
+    "de": "Kontakt",
+    "ru": "Контакты"
   },
   "status": "play",
   "category": "",
@@ -23,7 +25,9 @@
   "description": {
     "tr": "Adres, telefon, WhatsApp ve havuz saatleri.",
     "en": "Address, phone, WhatsApp and pool hours.",
-    "ar": "العنوان والهاتف وواتساب وساعات المسبح."
+    "ar": "العنوان والهاتف وواتساب وساعات المسبح.",
+    "de": "Adresse, Telefon, WhatsApp und Poolzeiten.",
+    "ru": "Адрес, телефон, WhatsApp и часы работы бассейна."
   },
   "spot": {
     "tr": "",
@@ -34,12 +38,16 @@
   "title": {
     "tr": "İletişim",
     "en": "Contact",
-    "ar": "اتصل بنا"
+    "ar": "اتصل بنا",
+    "de": "Kontakt",
+    "ru": "Контакты"
   },
   "keyword": {
     "tr": "iletişim",
     "en": "contact",
-    "ar": "اتصال"
+    "ar": "اتصال",
+    "de": "Kontakt",
+    "ru": "контакты"
   },
   "text": {},
   "update": "2026-11-16T18:04:24.628Z",

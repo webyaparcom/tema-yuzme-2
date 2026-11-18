@@ -5,12 +5,16 @@
       "name": {
         "tr": "Ücretler",
         "en": "Fees",
-        "ar": "الرسوم"
+        "ar": "الرسوم",
+        "de": "Preise",
+        "ru": "Цены"
       },
       "description": {
         "tr": "Yaşa ve seviyeye göre aylık paketler (kurgusal fiyatlar).",
         "en": "Monthly packages by age and level (fictional prices).",
-        "ar": "باقات شهرية حسب العمر والمستوى (أسعار افتراضية)."
+        "ar": "باقات شهرية حسب العمر والمستوى (أسعار افتراضية).",
+        "de": "Monatspakete nach Alter und Niveau (fiktive Preise).",
+        "ru": "Пакеты на месяц по возрасту и уровню (фиктивные цены)."
       },
       "path": "hizmetler",
       "icon": "payments",
@@ -30,7 +34,9 @@
       "name": {
         "tr": "Havuz",
         "en": "Pool",
-        "ar": "المسبح"
+        "ar": "المسبح",
+        "de": "Pool",
+        "ru": "Бассейн"
       },
       "status": "play",
       "id": "hakkimizda",
@@ -52,7 +58,9 @@
       "description": {
         "tr": "Su ölçümleri, eğitmen ve cankurtaran vardiyaları.",
         "en": "Water readings, coach and lifeguard shifts.",
-        "ar": "قياسات الماء ومناوبات المدربين والمنقذين."
+        "ar": "قياسات الماء ومناوبات المدربين والمنقذين.",
+        "de": "Wasserwerte, Schichtpläne für Trainer und Rettungsschwimmer.",
+        "ru": "Показатели воды, графики работы тренеров и спасателей."
       }
     },
     {
@@ -60,12 +68,16 @@
       "name": {
         "tr": "Kayıt",
         "en": "Booking",
-        "ar": "التسجيل"
+        "ar": "التسجيل",
+        "de": "Anmeldung",
+        "ru": "Запись"
       },
       "description": {
         "tr": "Ders × gün seans tablosundan kayıt talebi (demo).",
         "en": "Booking request from the class × day session table (demo).",
-        "ar": "طلب تسجيل من جدول الحصص حسب الحصة واليوم (تجريبي)."
+        "ar": "طلب تسجيل من جدول الحصص حسب الحصة واليوم (تجريبي).",
+        "de": "Anmeldeanfrage über die Kurs-×-Tag-Stundentabelle (Demo).",
+        "ru": "Заявка на запись из таблицы занятий «курс × день» (демо)."
       },
       "path": "teklif-al",
       "icon": "event_available",
@@ -84,7 +96,9 @@
       "name": {
         "tr": "İletişim",
         "en": "Contact",
-        "ar": "اتصل بنا"
+        "ar": "اتصل بنا",
+        "de": "Kontakt",
+        "ru": "Контакты"
       },
       "status": "play",
       "id": "iletisim",
@@ -105,7 +119,9 @@
       "description": {
         "tr": "Adres, telefon, WhatsApp ve havuz saatleri.",
         "en": "Address, phone, WhatsApp and pool hours.",
-        "ar": "العنوان والهاتف وواتساب وساعات المسبح."
+        "ar": "العنوان والهاتف وواتساب وساعات المسبح.",
+        "de": "Adresse, Telefon, WhatsApp und Poolzeiten.",
+        "ru": "Адрес, телефон, WhatsApp и часы работы бассейна."
       }
     }
   ],

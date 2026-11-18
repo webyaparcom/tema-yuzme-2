@@ -4,12 +4,16 @@
   "description": {
     "tr": "Martı Yüzme Okulu: 4 yaştan yetişkine küçük gruplarla yüzme dersleri, haftalık seans tablosu ve çevrim içi kayıt talebi. Her seansta cankurtaran gözetimi. Demo site; içerik kurgusaldır.",
     "en": "Marti Swim School: small-group swimming lessons from age 4 to adults, a weekly session table and online booking requests. A lifeguard at every session. Demo site; content is fictional.",
-    "ar": "مدرسة مارتي للسباحة: دروس سباحة في مجموعات صغيرة من عمر 4 سنوات حتى الكبار، وجدول حصص أسبوعي وطلب تسجيل عبر الإنترنت. منقذ في كل حصة. موقع تجريبي؛ المحتوى افتراضي."
+    "ar": "مدرسة مارتي للسباحة: دروس سباحة في مجموعات صغيرة من عمر 4 سنوات حتى الكبار، وجدول حصص أسبوعي وطلب تسجيل عبر الإنترنت. منقذ في كل حصة. موقع تجريبي؛ المحتوى افتراضي.",
+    "de": "Martı Yüzme Okulu: Schwimmkurse in kleinen Gruppen von 4 Jahren bis Erwachsene, wöchentlicher Stundenplan und Online-Anmeldeanfrage. Bei jeder Stunde Aufsicht durch Rettungsschwimmer. Demo-Website; die Inhalte sind fiktiv.",
+    "ru": "Martı Yüzme Okulu: занятия плаванием в малых группах от 4 лет до взрослых, недельное расписание и онлайн-заявка на запись. На каждом занятии присутствует спасатель. Демо-сайт; содержание вымышленное."
   },
   "keyword": {
     "tr": "yüzme okulu, yüzme kursu, çocuk yüzme dersi, yetişkin yüzme, seans",
     "en": "swim school, swimming course, kids swimming lessons, adult swimming, sessions",
-    "ar": "مدرسة سباحة، دورة سباحة، دروس سباحة للأطفال، سباحة الكبار، حصص"
+    "ar": "مدرسة سباحة، دورة سباحة، دروس سباحة للأطفال، سباحة الكبار، حصص",
+    "de": "Schwimmschule, Schwimmkurs, Kinderschwimmen, Erwachsenenschwimmen, Sitzung",
+    "ru": "школа плавания, курсы плавания, детское плавание, плавание для взрослых, сеанс"
   },
   "category": "Kurumsal",
   "name": "Martı Yüzme Okulu",
@@ -18,15 +22,27 @@
     "tr": true,
     "en": true,
     "ar": true,
-    "de": false,
-    "ru": false,
+    "de": true,
+    "ru": true,
     "es": false,
     "fr": false,
     "it": false,
     "ja": false,
     "zh": false,
     "ko": false,
-    "pt": false
+    "pt": false,
+    "fa": false,
+    "he": false,
+    "ur": false,
+    "nl": false,
+    "pl": false,
+    "uk": false,
+    "az": false,
+    "ka": false,
+    "el": false,
+    "bg": false,
+    "ro": false,
+    "hi": false
   },
   "logo": "logo.png",
   "multi": false,

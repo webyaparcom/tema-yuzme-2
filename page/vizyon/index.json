@@ -3,17 +3,23 @@
   "name": {
     "tr": "Vizyon",
     "en": "Vision",
-    "ar": "الرؤية"
+    "ar": "الرؤية",
+    "de": "Vision",
+    "ru": "Видение"
   },
   "description": {
     "tr": "Vizyonumuz",
     "en": "Our vision",
-    "ar": "رؤيتنا"
+    "ar": "رؤيتنا",
+    "de": "Unsere Vision",
+    "ru": "Наше видение"
   },
   "keyword": {
     "tr": "Vizyon",
     "en": "vision, our vision, goals",
-    "ar": "الرؤية, رؤيتنا, الأهداف"
+    "ar": "الرؤية, رؤيتنا, الأهداف",
+    "de": "Vision",
+    "ru": "Видение"
   },
   "path": "vizyon",
   "icon": "visibility",
@@ -29,12 +35,16 @@
   "text": {
     "tr": "<h2>Vizyonumuz</h2>\n<p>Mahalledeki her çocuğun suda kendini güvende hissettiği bir şehir.</p>",
     "en": "<h2>Our vision</h2>\n<p>A city where every child in the neighbourhood feels safe in the water.</p>",
-    "ar": "<h2>رؤيتنا</h2>\n<p>مدينة يشعر فيها كل طفل في الحي بالأمان في الماء.</p>"
+    "ar": "<h2>رؤيتنا</h2>\n<p>مدينة يشعر فيها كل طفل في الحي بالأمان في الماء.</p>",
+    "de": "<h2>Unsere Vision</h2>\n<p>Eine Stadt, in der sich jedes Kind im Viertel im Wasser sicher fühlt.</p>",
+    "ru": "<h2>Наше видение</h2>\n<p>Город, где каждый ребёнок в районе чувствует себя в безопасности в воде.</p>"
   },
   "title": {
     "tr": "Vizyon",
     "en": "Vision",
-    "ar": "الرؤية"
+    "ar": "الرؤية",
+    "de": "Vision",
+    "ru": "Видение"
   },
   "date": "2026-11-16T18:01:16.015Z",
   "update": "2026-11-16T18:04:24.635Z",
