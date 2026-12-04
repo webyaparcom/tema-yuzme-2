@@ -68,7 +68,8 @@ const basHtml = (B, ek) => {
 /* öğeler: @home@ + pagesetting sayfaları (yayında, kategorisiz) + data ek bağlantıları (menu-10 ile aynı sıra) */
 const sayfa = page || {};
 let maks = parseInt(des.maxpages, 10);
-if (!Number.isFinite(maks)) maks = 0;
+/* ANA KURAL (30 Kas): üst menü özellikle istenmedikçe en çok 6 öğe (@home@ + 5 sayfa); daha fazlası için desing.maxpages açıkça verilir. */
+if (!Number.isFinite(maks) || maks <= 0) maks = 5;
 const ps = Array.isArray(webmakerdata?.pagesetting?.data) ? webmakerdata.pagesetting.data.find((it) => it?.modulestatus?.page) : null;
 const sSatir = ps && Array.isArray(webmakerdata?.[ps.path]?.data) ? webmakerdata[ps.path].data : [];
 const kayitlar = [{ ad: "@home@", url: wxLangInternalHref(""), aktif: !sayfa.path, dis: false }];
